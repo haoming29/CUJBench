@@ -23,8 +23,8 @@ The released artifact expands to `scenarios/` with the active registry, taxonomy
 ## Quick Start
 
 ```bash
-git clone git@github.com:haoming29/cuj-bench-corpus.git
-cd cuj-bench-corpus
+git clone git@github.com:haoming29/CUJBench.git
+cd CUJBench
 git lfs pull
 ```
 
@@ -47,7 +47,7 @@ copied verbatim from the released review archive, together with a subset
 ## Repository Layout
 
 ```text
-cuj-bench-corpus/
+CUJBench/
 ├── artifacts/        # Corpus bundle and manifest
 ├── docs/             # Documentation and evaluation guide
 ├── harness/          # Source code of the evaluation harness
