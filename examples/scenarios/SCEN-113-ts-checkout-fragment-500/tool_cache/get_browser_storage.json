@@ -1,0 +1,13 @@
+{
+  "steps": {
+    "1": {
+      "localStorage": {
+        "showBoundaries": "false"
+      },
+      "sessionStorage": {},
+      "cookies": ""
+    }
+  },
+  "total_steps": 1,
+  "hint": "Compare storage state across steps to identify cart/session persistence issues"
+}

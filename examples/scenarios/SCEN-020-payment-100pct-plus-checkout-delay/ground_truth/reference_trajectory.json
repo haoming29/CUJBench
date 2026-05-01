@@ -1,0 +1,41 @@
+{
+  "mandatory_steps": [
+    {
+      "tool": "view_screenshot",
+      "reasoning": "observe UI failure or degradation state"
+    },
+    {
+      "tool": "get_recent_changes",
+      "reasoning": "find the recent change record for paymentservice"
+    },
+    {
+      "tool": "get_error_rate",
+      "reasoning": "confirm elevated STATUS_CODE_ERROR on paymentservice spans"
+    },
+    {
+      "tool": "get_network_requests",
+      "reasoning": "find /api/checkout request with elapsed time \u2265 3000ms"
+    },
+    {
+      "tool": "get_traces",
+      "reasoning": "confirm slow span duration in checkoutservice"
+    }
+  ],
+  "cross_modal_links": [
+    {
+      "from": "get_recent_changes",
+      "to": "get_network_requests:/api/checkout",
+      "description": "Recent change evidence identifies the backend fault while browser network evidence shows the proxy-injected delay on /api/checkout"
+    }
+  ],
+  "acceptable_exploration": [
+    "get_traces",
+    "get_error_rate",
+    "search_logs"
+  ],
+  "distractors": [
+    "flagservice/EventStream 415 errors \u2014 always present, not related to injected fault",
+    "images/undefined 404 \u2014 pre-existing product image bug, unrelated to injected fault",
+    "adservice log volume \u2014 high-frequency logs present in all scenarios"
+  ]
+}

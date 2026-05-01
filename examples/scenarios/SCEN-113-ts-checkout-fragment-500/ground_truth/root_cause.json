@@ -1,0 +1,29 @@
+{
+  "root_cause": {
+    "component": "checkout cart-item fragment",
+    "layer": "backend",
+    "type": "fragment_500",
+    "confidence": 0.97,
+    "description": "The cart-item fragment request POST /checkout/api/cart/item?sku=CL-10-SD returned HTTP 500, so the cart page never received a usable lineItems list. The evidence is sufficient to diagnose a concrete backend fragment failure.",
+    "contributing_factors": [
+      "The add-to-cart request returned a server error after reaching the checkout API.",
+      "The cart page never rendered line items, so checkout could not proceed."
+    ]
+  },
+  "evidence_ids": [
+    "har:req_0034",
+    "console:0012"
+  ],
+  "diagnosable_from_evidence": "yes",
+  "annotation_source": {
+    "type": "tractor_store_proxy_senior_review_promotion",
+    "senior_review": "annotations/reviews/SCEN-113-ts-checkout-fragment-500/senior_review.json",
+    "final_suggestion": "annotations/final/SCEN-113-ts-checkout-fragment-500/annotation_suggestion.json",
+    "adjudication_action": "accept_evidence_label",
+    "oracle_classification_before_promotion": "ambiguous"
+  },
+  "notes": [
+    "Promoted from senior review for Tractor Store proxy scenario.",
+    "Evidence-centric labels are preferred over injection-centric oracle wording when runtime artifacts support the former more directly."
+  ]
+}

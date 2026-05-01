@@ -1,0 +1,9 @@
+{
+  "steps": {
+    "1": "browser/screenshots/step_001-product.png",
+    "2": "browser/screenshots/step_002-after-add.png",
+    "3": "browser/screenshots/step_003-cart-page.png",
+    "4": "browser/screenshots/test-failed-1.png"
+  },
+  "total_steps": 4
+}

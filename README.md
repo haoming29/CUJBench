@@ -37,6 +37,13 @@ uv run cujbench restore --dest /path/to/workspace
 This extracts a `scenarios/` directory into the destination path. If you want to
 restore a non-default archive, pass `--bundle /path/to/archive.tar.gz`.
 
+## Browse Example Scenarios
+
+If you want to inspect a few released scenarios without restoring the full
+bundle, see [examples/](examples). It contains five representative scenarios
+copied verbatim from the released review archive, together with a subset
+`registry.json` for navigation.
+
 ## Repository Layout
 
 ```text
@@ -44,6 +51,7 @@ cuj-bench-corpus/
 ├── artifacts/        # Corpus bundle and manifest
 ├── docs/             # Documentation and evaluation guide
 ├── harness/          # Source code of the evaluation harness
+├── examples/         # Small browseable subset of released scenarios
 ├── scripts/          # Shell helper for bundle restore compatibility
 ├── tests/            # Python test suite for the harness
 ├── .env.example      # Environment variable template

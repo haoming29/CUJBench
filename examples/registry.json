@@ -1,0 +1,261 @@
+[
+  {
+    "scenario_id": "SCEN-005-cart-failure",
+    "cuj": "checkout",
+    "injection_type": "flagd",
+    "params": {
+      "flag": "cartFailure",
+      "variant": "on"
+    },
+    "modality_requirement": 2,
+    "primary_evidence": [
+      "backend"
+    ],
+    "backend_tools_diagnostic": true,
+    "browser_tools_diagnostic": false,
+    "description": "Cart service failures via flagd \u2014 cart RPC errors in Jaeger",
+    "taxonomy": {
+      "injection_class": "flagd/error",
+      "modality_requirement": 2,
+      "root_cause_visibility": 3,
+      "diagnostic_depth": 2,
+      "temporal_complexity": 1,
+      "root_cause_type": 1,
+      "composite": 0.4667,
+      "difficulty": "Medium"
+    },
+    "expected_cuj_outcome": {
+      "status": "fail",
+      "failure_mode": "functional_failure",
+      "expected_source": "CartService.EmptyCart returns an error when checkout tries to clear the cart",
+      "expected_user_signal": "The checkout synthetic user should observe the cart-empty action fail before checkout can proceed.",
+      "required_evidence": [
+        {
+          "family": "cuj_report"
+        },
+        {
+          "family": "change",
+          "match": {
+            "service": "cartservice"
+          }
+        },
+        {
+          "family": "trace",
+          "match": {
+            "operation_contains": "EmptyCart",
+            "error": true
+          }
+        }
+      ]
+    },
+    "app": "otel-demo"
+  },
+  {
+    "scenario_id": "SCEN-020-payment-100pct-plus-checkout-delay",
+    "cuj": "checkout",
+    "injection_type": "compound",
+    "params": {
+      "flagd": {
+        "flag": "paymentFailure",
+        "variant": "100%"
+      },
+      "proxy": {
+        "type": "delay",
+        "path_pattern": "/api/checkout",
+        "delay_ms": 3000
+      }
+    },
+    "modality_requirement": 2,
+    "primary_evidence": [
+      "backend",
+      "browser"
+    ],
+    "backend_tools_diagnostic": true,
+    "browser_tools_diagnostic": true,
+    "description": "Compound: 100% payment failure + 3s checkout delay \u2014 payment errors visible in Jaeger, delay visible in HAR timing",
+    "taxonomy": {
+      "injection_class": "compound",
+      "modality_requirement": 2,
+      "root_cause_visibility": 2,
+      "diagnostic_depth": 3,
+      "temporal_complexity": 3,
+      "root_cause_type": 3,
+      "composite": 0.8667,
+      "difficulty": "Hard"
+    },
+    "expected_cuj_outcome": {
+      "status": "fail",
+      "failure_mode": "compound_failure",
+      "expected_source": "paymentservice Charge returns payment processing errors according to the active failure percentage + fault-proxy delays /api/checkout by 3000ms",
+      "expected_user_signal": "Checkout submission should fail, return an error status, time out, or complete only after visible degradation.",
+      "required_evidence": [
+        {
+          "family": "cuj_report"
+        },
+        {
+          "family": "change",
+          "match": {
+            "service": "paymentservice"
+          }
+        },
+        {
+          "family": "trace",
+          "match": {
+            "operation_contains": "PaymentService",
+            "error": true
+          }
+        },
+        {
+          "family": "har",
+          "match": {
+            "url_contains": "/api/checkout",
+            "min_time_ms": 1800
+          }
+        }
+      ]
+    },
+    "app": "otel-demo"
+  },
+  {
+    "scenario_id": "SCEN-049-reviews-llm-rate-limit",
+    "cuj": "reviews",
+    "injection_type": "fault_proxy",
+    "params": {
+      "type": "http_error",
+      "path_pattern": "/api/product-ask-ai-assistant",
+      "status": 429
+    },
+    "modality_requirement": 1,
+    "primary_evidence": [
+      "browser"
+    ],
+    "backend_tools_diagnostic": false,
+    "browser_tools_diagnostic": true,
+    "description": "AI assistant API returns 429 rate limit \u2014 proxy intercepts; AI Response text never renders; HAR shows 429 on /api/product-ask-ai-assistant",
+    "taxonomy": {
+      "injection_class": "fault_proxy/http_error",
+      "modality_requirement": 1,
+      "root_cause_visibility": 3,
+      "diagnostic_depth": 2,
+      "temporal_complexity": 1,
+      "root_cause_type": 1,
+      "composite": 0.4,
+      "difficulty": "Easy"
+    },
+    "expected_cuj_outcome": {
+      "status": "fail",
+      "failure_mode": "functional_failure",
+      "expected_source": "fault-proxy returns HTTP 429 for /api/product-ask-ai-assistant",
+      "expected_user_signal": "The reviews synthetic user should observe AI assistant failure or missing AI response.",
+      "required_evidence": [
+        {
+          "family": "cuj_report"
+        },
+        {
+          "family": "har",
+          "match": {
+            "url_contains": "/api/product-ask-ai-assistant",
+            "status": 429
+          }
+        }
+      ]
+    },
+    "app": "otel-demo"
+  },
+  {
+    "scenario_id": "SCEN-113-ts-checkout-fragment-500",
+    "app": "tractor-store",
+    "cuj": "ts-checkout",
+    "injection_type": "fault_proxy",
+    "params": {
+      "type": "http_error",
+      "path_pattern": "/checkout/api/cart/item",
+      "status": 500
+    },
+    "modality_requirement": 1,
+    "primary_evidence": [
+      "browser",
+      "backend"
+    ],
+    "backend_tools_diagnostic": true,
+    "browser_tools_diagnostic": true,
+    "description": "Checkout cart-item API returns 500 \u2014 checkout flow cannot add the item to cart",
+    "taxonomy": {
+      "injection_class": "fault_proxy/http_error",
+      "modality_requirement": 1,
+      "root_cause_visibility": 3,
+      "diagnostic_depth": 2,
+      "temporal_complexity": 1,
+      "root_cause_type": 1,
+      "composite": 0.4,
+      "difficulty": "Easy"
+    },
+    "expected_cuj_outcome": {
+      "status": "fail",
+      "failure_mode": "functional_failure",
+      "expected_source": "fault proxy returns HTTP 500 from the checkout add-to-cart API endpoint",
+      "expected_user_signal": "The checkout CUJ cannot add the selected item to the cart and eventually times out waiting for the cart line item.",
+      "required_evidence": [
+        {
+          "family": "cuj_report",
+          "match": {
+            "passed_cleanly": false
+          }
+        },
+        {
+          "family": "har",
+          "match": {
+            "url_contains": "/checkout/api/cart/item",
+            "method": "POST",
+            "status": 500
+          }
+        },
+        {
+          "family": "screenshot"
+        }
+      ]
+    }
+  },
+  {
+    "scenario_id": "SCEN-121-ts-cart-event-wrong-name",
+    "app": "tractor-store",
+    "cuj": "ts-cart",
+    "mutation_patch": "infra/tractor-store/mutations/ts-cart-event-wrong-name",
+    "params": {
+      "file": "AddToCartCe.jsx (compiled checkout/static/client.js)",
+      "change": "CustomEvent dispatch name: checkout:cart-updated \u2192 checkout:cart_updated (hyphen\u2192underscore)"
+    },
+    "description": "AddToCartCe dispatches checkout:cart_updated (underscore). MiniCartCe listens for checkout:cart-updated (hyphen). Minicart count does not update after add-to-cart.",
+    "primary_evidence": [
+      "get_frontend_spans",
+      "get_browser_console",
+      "get_network_requests"
+    ],
+    "browser_tools_diagnostic": [
+      "get_frontend_spans",
+      "get_browser_console",
+      "get_network_requests",
+      "view_screenshot"
+    ],
+    "backend_tools_diagnostic": [],
+    "expected_cuj_outcome": {
+      "status": "fail",
+      "failure_mode": "functional_failure",
+      "expected_source": "AddToCartCe dispatches checkout:cart_updated (underscore) instead of checkout:cart-updated (hyphen); MiniCartCe listener never receives the event",
+      "expected_user_signal": "Add-to-cart POST succeeds server-side but the minicart count does not update; cross-team event contract between checkout and minicart is broken",
+      "required_evidence": [
+        {
+          "family": "cuj_report"
+        },
+        {
+          "family": "console"
+        }
+      ]
+    },
+    "modality_requirement": 1,
+    "injection_type": "mutation",
+    "taxonomy": {
+      "difficulty": "medium"
+    }
+  }
+]

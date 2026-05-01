@@ -1,0 +1,69 @@
+{
+  "cuj_id": "ts-checkout",
+  "test_title": "happy-path checkout completes",
+  "passed": false,
+  "passed_cleanly": false,
+  "status": "unexpected",
+  "expected_status": "passed",
+  "duration_ms": 19421,
+  "stats": {
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0,
+    "duration_ms": 48279.5,
+    "start_time": "2026-04-18T21:04:36.419Z"
+  },
+  "retry_count": 1,
+  "attempts": [
+    {
+      "index": 0,
+      "status": "failed",
+      "duration_ms": 19868,
+      "retry": 0,
+      "error": {
+        "message": "Error: expect(locator).toBeVisible() failed\n\nLocator: locator('[class*=\"lineItems\"] li').first()\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 15000ms\n  - waiting for locator('[class*=\"lineItems\"] li').first()\n",
+        "snippet": "  44 |   await expect(\n  45 |     page.locator('[class*=\"lineItems\"] li').first()\n> 46 |   ).toBeVisible({ timeout: 15_000 });\n     |     ^\n  47 |\n  48 |   // \u2500\u2500 Step 3: Checkout form \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n  49 |   // Click the \"Checkout\" link on the cart page",
+        "location": "***"
+      }
+    },
+    {
+      "index": 1,
+      "status": "failed",
+      "duration_ms": 19421,
+      "retry": 1,
+      "error": {
+        "message": "Error: expect(locator).toBeVisible() failed\n\nLocator: locator('[class*=\"lineItems\"] li').first()\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 15000ms\n  - waiting for locator('[class*=\"lineItems\"] li').first()\n",
+        "snippet": "  44 |   await expect(\n  45 |     page.locator('[class*=\"lineItems\"] li').first()\n> 46 |   ).toBeVisible({ timeout: 15_000 });\n     |     ^\n  47 |\n  48 |   // \u2500\u2500 Step 3: Checkout form \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n  49 |   // Click the \"Checkout\" link on the cart page",
+        "location": "***"
+      }
+    }
+  ],
+  "first_failed_attempt": {
+    "index": 0,
+    "status": "failed",
+    "duration_ms": 19868,
+    "retry": 0,
+    "error": {
+      "message": "Error: expect(locator).toBeVisible() failed\n\nLocator: locator('[class*=\"lineItems\"] li').first()\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 15000ms\n  - waiting for locator('[class*=\"lineItems\"] li').first()\n",
+      "snippet": "  44 |   await expect(\n  45 |     page.locator('[class*=\"lineItems\"] li').first()\n> 46 |   ).toBeVisible({ timeout: 15_000 });\n     |     ^\n  47 |\n  48 |   // \u2500\u2500 Step 3: Checkout form \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n  49 |   // Click the \"Checkout\" link on the cart page",
+      "location": "***"
+    }
+  },
+  "last_attempt": {
+    "index": 1,
+    "status": "failed",
+    "duration_ms": 19421,
+    "retry": 1,
+    "error": {
+      "message": "Error: expect(locator).toBeVisible() failed\n\nLocator: locator('[class*=\"lineItems\"] li').first()\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 15000ms\n  - waiting for locator('[class*=\"lineItems\"] li').first()\n",
+      "snippet": "  44 |   await expect(\n  45 |     page.locator('[class*=\"lineItems\"] li').first()\n> 46 |   ).toBeVisible({ timeout: 15_000 });\n     |     ^\n  47 |\n  48 |   // \u2500\u2500 Step 3: Checkout form \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n  49 |   // Click the \"Checkout\" link on the cart page",
+      "location": "***"
+    }
+  },
+  "error": {
+    "message": "Error: expect(locator).toBeVisible() failed\n\nLocator: locator('[class*=\"lineItems\"] li').first()\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 15000ms\n  - waiting for locator('[class*=\"lineItems\"] li').first()\n",
+    "snippet": "  44 |   await expect(\n  45 |     page.locator('[class*=\"lineItems\"] li').first()\n> 46 |   ).toBeVisible({ timeout: 15_000 });\n     |     ^\n  47 |\n  48 |   // \u2500\u2500 Step 3: Checkout form \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n  49 |   // Click the \"Checkout\" link on the cart page",
+    "location": "***"
+  }
+}

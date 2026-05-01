@@ -1,0 +1,25 @@
+{
+  "snapshot": {
+    "callId": "call@46",
+    "snapshotName": "after@call@46",
+    "pageId": "page@9996d2d8ac236e2965debb70161d547f",
+    "frameId": "frame@5ae87cfd9c10fc8935802302ab16481c",
+    "frameUrl": "http://localhost:3090/checkout/cart",
+    "doctype": "html",
+    "html": [
+      [
+        2,
+        4
+      ]
+    ],
+    "viewport": {
+      "width": 1280,
+      "height": 720
+    },
+    "timestamp": 22883.672,
+    "wallTime": 1776546298163,
+    "collectionTime": 0.699999988079071,
+    "resourceOverrides": [],
+    "isMainFrame": true
+  }
+}
