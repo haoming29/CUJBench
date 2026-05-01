@@ -92,9 +92,6 @@ Other supported baselines:
 
 For batch runs and more evaluation details, see [docs/evaluation.md](docs/evaluation.md).
 
-For users who prefer direct module invocation, `python -m harness.run_eval` and
-`python -m harness.run_batch` remain available, but the primary CLI is `cujbench`.
-
 ## Restored Scenario Layout
 
 ```text
@@ -151,12 +148,10 @@ For the full metadata map, see `scenarios/registry.json` after restoring the bun
 
 ## Benchmark Components
 
-CUJBench is organized around the following components:
-
-- Scenario generation: fault injection plus CUJ execution and evidence capture
-- Snapshot packaging: release bundle construction and completeness validation
-- Tool-cache builder: deterministic cached responses for the fixed tool API
-- Evaluation harness: retrieval baseline, browser-only agent, and full-toolset agent
+- [✅ Available] **Scenario Corpus**: Released scenarios with cached tool responses and scoring annotations.
+- [✅ Available] **Evaluation Harness**: Deterministic evaluation with `agent-full`, `agent-browser-only`, and `baseline-retrieval`.
+- [✅ Available] **CLI Workflows**: Restore, single-run, and batch-evaluation commands for the public release.
+- [🚧 Coming Soon] **Scenario Generation And Packaging Pipeline**: Public capture, packaging, and bundle-construction workflow.
 
 ## Citation
 
