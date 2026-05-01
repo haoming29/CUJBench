@@ -1,0 +1,46 @@
+{
+  "mandatory_steps": [
+    {
+      "tool": "get_cuj_report",
+      "reasoning": "The user-visible failure is the missing cart contents after the checkout fragment request."
+    },
+    {
+      "tool": "get_network_requests",
+      "reasoning": "The cart-item fragment itself failed at the backend response layer. Evidence: har:req_0034"
+    },
+    {
+      "tool": "get_browser_console",
+      "reasoning": "The browser observed the same server error that the HAR captured. Evidence: console:0012"
+    }
+  ],
+  "cross_modal_links": [],
+  "acceptable_exploration": [
+    "Inspect the DOM snapshot to confirm the missing line items.",
+    "Use the Playwright report to verify the cart page never rendered the list."
+  ],
+  "distractors": [
+    "Third-party CDN image/helper requests are normal Tractor Store dependencies unless the target fault is specifically CDN-related.",
+    "Backend traces may be sparse for fault-proxy scenarios because the proxy can inject browser-visible failures before upstream services observe them.",
+    "Do not diagnose archived/superseded scenarios from active registry expectations."
+  ],
+  "diagnostic_notes": {
+    "mandatory_steps_from_review": [
+      "Start from the checkout CUJ failure on the cart page.",
+      "Verify the cart-item request returned HTTP 500 in HAR evidence.",
+      "Confirm the browser console saw the same 500 response."
+    ],
+    "acceptable_exploration_from_review": [
+      "Inspect the DOM snapshot to confirm the missing line items.",
+      "Use the Playwright report to verify the cart page never rendered the list."
+    ],
+    "ordering_constraints_from_review": [
+      "Do not infer a payment-service issue without payment-specific evidence.",
+      "Do not promote frontend request-shape issues over the direct backend 500 without evidence."
+    ]
+  },
+  "annotation_source": {
+    "type": "tractor_store_proxy_senior_review_promotion",
+    "senior_review": "annotations/reviews/SCEN-113-ts-checkout-fragment-500/senior_review.json",
+    "final_suggestion": "annotations/final/SCEN-113-ts-checkout-fragment-500/annotation_suggestion.json"
+  }
+}

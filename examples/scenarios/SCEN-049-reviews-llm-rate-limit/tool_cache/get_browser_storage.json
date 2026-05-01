@@ -1,0 +1,5 @@
+{
+  "steps": {},
+  "total_steps": 0,
+  "hint": "Compare storage state across steps to identify cart/session persistence issues"
+}

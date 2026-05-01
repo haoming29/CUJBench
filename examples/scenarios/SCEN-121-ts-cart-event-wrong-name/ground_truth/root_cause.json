@@ -1,0 +1,28 @@
+{
+  "root_cause": {
+    "component": "checkout add-to-cart custom element",
+    "layer": "frontend",
+    "type": "custom_event_name_mismatch",
+    "description": "The cart CUJ fails after add-to-cart because the checkout add-to-cart component dispatches checkout:cart_updated, while the rest of the cart UI expects checkout:cart-updated. The add-to-cart API succeeds, but the cart event contract is broken and cart state is not reflected correctly on the cart page.",
+    "contributing_factors": [
+      "console:0011 records the dispatched event as checkout:cart_updated rather than checkout:cart-updated."
+    ]
+  },
+  "evidence_ids": [
+    "console:0011",
+    "har:req_0076",
+    "cuj_report:failed_step"
+  ],
+  "diagnosable_from_evidence": "yes",
+  "annotation_source": {
+    "type": "tractor_store_senior_review_promotion",
+    "senior_review": "annotations/reviews/SCEN-121-ts-cart-event-wrong-name/senior_review.json",
+    "final_suggestion": "annotations/final/SCEN-121-ts-cart-event-wrong-name/annotation_suggestion.json",
+    "adjudication_action": "accept_evidence_label",
+    "oracle_classification_before_promotion": "placeholder"
+  },
+  "notes": [
+    "Promoted from senior-review synthesis for Tractor Store mutation scenario.",
+    "Partial labels avoid overclaiming exact mutation mechanics when packaged evidence only proves the user-visible propagation/persistence symptom."
+  ]
+}

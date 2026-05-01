@@ -1,0 +1,9 @@
+{
+  "alert_id": "cujbench-SCEN-049-reviews-llm-rate-limit",
+  "triggered_at": "2026-04-13T05:02:53.785080+00:00",
+  "severity": "high",
+  "title": "CUJ failure detected: reviews",
+  "description": "Playwright reviews test failed \u2014 product reviews section or AI assistant panel did not render within timeout",
+  "affected_cuj": "reviews",
+  "scenario_id": "SCEN-049-reviews-llm-rate-limit"
+}

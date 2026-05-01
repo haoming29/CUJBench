@@ -1,0 +1,25 @@
+{
+  "root_cause": {
+    "component": "product AI assistant API endpoint",
+    "layer": "backend",
+    "type": "http_429_rate_limit",
+    "description": "The reviews CUJ reached the AI assistant action, but the server-side /api/product-ask-ai-assistant request returned HTTP 429, causing the status assertion to fail.",
+    "contributing_factors": []
+  },
+  "evidence_ids": [
+    "har:req_0063"
+  ],
+  "diagnosable_from_evidence": "yes",
+  "annotation_source": {
+    "type": "agent_review_promotion",
+    "senior_review": "annotations/reviews/SCEN-049-reviews-llm-rate-limit/senior_review.json",
+    "final_suggestion": "annotations/final/SCEN-049-reviews-llm-rate-limit/annotation_suggestion.json",
+    "adjudication_action": "oracle_outdated",
+    "oracle_classification_before_promotion": "ambiguous"
+  },
+  "notes": [
+    "The final suggestion diagnoses the observed 429 endpoint rejection and does not claim a deeper quota, proxy, or deployment cause.",
+    "SRE reports agreed on the core evidence; this suggestion revises the layer to backend because the user action failed on a server-side API response.",
+    "This suggestion is not promoted to oracle ground truth."
+  ]
+}

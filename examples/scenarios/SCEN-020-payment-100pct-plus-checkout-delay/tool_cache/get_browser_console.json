@@ -1,0 +1,83 @@
+{
+  "entries": {
+    "console:0000": {
+      "type": "console",
+      "messageType": "error",
+      "text": "Failed to load resource: the server responded with a status of 415 (Unsupported Media Type)",
+      "args": [],
+      "location": {
+        "url": "http://localhost:8090/flagservice/flagd.evaluation.v1.Service/EventStream",
+        "lineNumber": 0,
+        "columnNumber": 0
+      },
+      "time": 7211.851,
+      "pageId": "page@13c5c1779364d149d39af1f75c3ab002"
+    },
+    "console:0001": {
+      "type": "console",
+      "messageType": "error",
+      "text": "Failed to load resource: the server responded with a status of 415 (Unsupported Media Type)",
+      "args": [],
+      "location": {
+        "url": "http://localhost:8090/flagservice/flagd.evaluation.v1.Service/EventStream",
+        "lineNumber": 0,
+        "columnNumber": 0
+      },
+      "time": 7513.432,
+      "pageId": "page@13c5c1779364d149d39af1f75c3ab002"
+    },
+    "console:0002": {
+      "type": "console",
+      "messageType": "error",
+      "text": "Failed to load resource: the server responded with a status of 415 (Unsupported Media Type)",
+      "args": [],
+      "location": {
+        "url": "http://localhost:8090/flagservice/flagd.evaluation.v1.Service/EventStream",
+        "lineNumber": 0,
+        "columnNumber": 0
+      },
+      "time": 8132.525,
+      "pageId": "page@13c5c1779364d149d39af1f75c3ab002"
+    },
+    "console:0003": {
+      "type": "console",
+      "messageType": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "args": [],
+      "location": {
+        "url": "http://localhost:8090/images/products/undefined",
+        "lineNumber": 0,
+        "columnNumber": 0
+      },
+      "time": 8874.828,
+      "pageId": "page@13c5c1779364d149d39af1f75c3ab002"
+    },
+    "console:0004": {
+      "type": "console",
+      "messageType": "error",
+      "text": "Failed to load resource: the server responded with a status of 415 (Unsupported Media Type)",
+      "args": [],
+      "location": {
+        "url": "http://localhost:8090/flagservice/flagd.evaluation.v1.Service/EventStream",
+        "lineNumber": 0,
+        "columnNumber": 0
+      },
+      "time": 8955.687,
+      "pageId": "page@13c5c1779364d149d39af1f75c3ab002"
+    },
+    "console:0005": {
+      "type": "console",
+      "messageType": "error",
+      "text": "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+      "args": [],
+      "location": {
+        "url": "http://localhost:8090/api/checkout?currencyCode=USD",
+        "lineNumber": 0,
+        "columnNumber": 0
+      },
+      "time": 14707.934,
+      "pageId": "page@13c5c1779364d149d39af1f75c3ab002"
+    }
+  },
+  "count": 6
+}

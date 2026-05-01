@@ -1,0 +1,109 @@
+{
+  "entries": {
+    "console:0000": {
+      "type": "console",
+      "messageType": "error",
+      "text": "Failed to load resource: the server responded with a status of 415 (Unsupported Media Type)",
+      "args": [],
+      "location": {
+        "url": "http://localhost:8090/flagservice/flagd.evaluation.v1.Service/EventStream",
+        "lineNumber": 0,
+        "columnNumber": 0
+      },
+      "time": 9758.06,
+      "pageId": "page@49d8a4795c03f8abd4a09f97a9ee3194"
+    },
+    "console:0001": {
+      "type": "console",
+      "messageType": "error",
+      "text": "Failed to load resource: the server responded with a status of 415 (Unsupported Media Type)",
+      "args": [],
+      "location": {
+        "url": "http://localhost:8090/flagservice/flagd.evaluation.v1.Service/EventStream",
+        "lineNumber": 0,
+        "columnNumber": 0
+      },
+      "time": 10060.097,
+      "pageId": "page@49d8a4795c03f8abd4a09f97a9ee3194"
+    },
+    "console:0002": {
+      "type": "console",
+      "messageType": "error",
+      "text": "Failed to load resource: the server responded with a status of 415 (Unsupported Media Type)",
+      "args": [],
+      "location": {
+        "url": "http://localhost:8090/flagservice/flagd.evaluation.v1.Service/EventStream",
+        "lineNumber": 0,
+        "columnNumber": 0
+      },
+      "time": 11233.667,
+      "pageId": "page@49d8a4795c03f8abd4a09f97a9ee3194"
+    },
+    "console:0003": {
+      "type": "console",
+      "messageType": "error",
+      "text": "Failed to load resource: the server responded with a status of 415 (Unsupported Media Type)",
+      "args": [],
+      "location": {
+        "url": "http://localhost:8090/flagservice/flagd.evaluation.v1.Service/EventStream",
+        "lineNumber": 0,
+        "columnNumber": 0
+      },
+      "time": 12045.537,
+      "pageId": "page@49d8a4795c03f8abd4a09f97a9ee3194"
+    },
+    "console:0004": {
+      "type": "console",
+      "messageType": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "args": [],
+      "location": {
+        "url": "http://localhost:8090/images/products/undefined",
+        "lineNumber": 0,
+        "columnNumber": 0
+      },
+      "time": 12867.213,
+      "pageId": "page@49d8a4795c03f8abd4a09f97a9ee3194"
+    },
+    "console:0005": {
+      "type": "console",
+      "messageType": "error",
+      "text": "Failed to load resource: the server responded with a status of 503 (Service Unavailable)",
+      "args": [],
+      "location": {
+        "url": "http://localhost:8080/otlp-http/v1/traces",
+        "lineNumber": 0,
+        "columnNumber": 0
+      },
+      "time": 19199.945,
+      "pageId": "page@49d8a4795c03f8abd4a09f97a9ee3194"
+    },
+    "console:0006": {
+      "type": "console",
+      "messageType": "error",
+      "text": "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+      "args": [],
+      "location": {
+        "url": "http://localhost:8090/api/cart?",
+        "lineNumber": 0,
+        "columnNumber": 0
+      },
+      "time": 19621.18,
+      "pageId": "page@49d8a4795c03f8abd4a09f97a9ee3194"
+    },
+    "console:0007": {
+      "type": "console",
+      "messageType": "error",
+      "text": "Failed to load resource: the server responded with a status of 503 (Service Unavailable)",
+      "args": [],
+      "location": {
+        "url": "http://localhost:8080/otlp-http/v1/traces",
+        "lineNumber": 0,
+        "columnNumber": 0
+      },
+      "time": 20524.756,
+      "pageId": "page@49d8a4795c03f8abd4a09f97a9ee3194"
+    }
+  },
+  "count": 8
+}

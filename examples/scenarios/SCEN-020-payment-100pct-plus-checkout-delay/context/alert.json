@@ -1,0 +1,9 @@
+{
+  "alert_id": "cujbench-SCEN-020-payment-100pct-plus-checkout-delay",
+  "triggered_at": "2026-04-12T23:44:57.053116+00:00",
+  "severity": "high",
+  "title": "CUJ failure detected: checkout",
+  "description": "Playwright checkout test failed \u2014 order confirmation page did not render within the expected timeout",
+  "affected_cuj": "checkout",
+  "scenario_id": "SCEN-020-payment-100pct-plus-checkout-delay"
+}

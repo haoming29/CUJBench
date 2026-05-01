@@ -1,0 +1,306 @@
+{
+  "entries": {
+    "console:0000": {
+      "type": "console",
+      "messageType": "log",
+      "text": "explore-header hydrated",
+      "args": [
+        {
+          "preview": "explore-header hydrated",
+          "value": "explore-header hydrated"
+        }
+      ],
+      "location": {
+        "url": "http://localhost:3090/explore/static/client.js",
+        "lineNumber": 0,
+        "columnNumber": 22290
+      },
+      "time": 4406.276,
+      "pageId": "page@9996d2d8ac236e2965debb70161d547f"
+    },
+    "console:0001": {
+      "type": "console",
+      "messageType": "log",
+      "text": "explore-footer hydrated",
+      "args": [
+        {
+          "preview": "explore-footer hydrated",
+          "value": "explore-footer hydrated"
+        }
+      ],
+      "location": {
+        "url": "http://localhost:3090/explore/static/client.js",
+        "lineNumber": 0,
+        "columnNumber": 23523
+      },
+      "time": 4410.609,
+      "pageId": "page@9996d2d8ac236e2965debb70161d547f"
+    },
+    "console:0002": {
+      "type": "console",
+      "messageType": "log",
+      "text": "explore client ready",
+      "args": [
+        {
+          "preview": "explore client ready",
+          "value": "explore client ready"
+        }
+      ],
+      "location": {
+        "url": "http://localhost:3090/explore/static/client.js",
+        "lineNumber": 0,
+        "columnNumber": 29347
+      },
+      "time": 4411.78,
+      "pageId": "page@9996d2d8ac236e2965debb70161d547f"
+    },
+    "console:0003": {
+      "type": "console",
+      "messageType": "log",
+      "text": "decide client ready",
+      "args": [
+        {
+          "preview": "decide client ready",
+          "value": "decide client ready"
+        }
+      ],
+      "location": {
+        "url": "http://localhost:3090/decide/static/client.js",
+        "lineNumber": 0,
+        "columnNumber": 20195
+      },
+      "time": 4432.491,
+      "pageId": "page@9996d2d8ac236e2965debb70161d547f"
+    },
+    "console:0004": {
+      "type": "console",
+      "messageType": "log",
+      "text": "checkout client ready",
+      "args": [
+        {
+          "preview": "checkout client ready",
+          "value": "checkout client ready"
+        }
+      ],
+      "location": {
+        "url": "http://localhost:3090/checkout/static/client.js",
+        "lineNumber": 1,
+        "columnNumber": 9426
+      },
+      "time": 4440.904,
+      "pageId": "page@9996d2d8ac236e2965debb70161d547f"
+    },
+    "console:0005": {
+      "type": "console",
+      "messageType": "log",
+      "text": "explore-header hydrated",
+      "args": [
+        {
+          "preview": "explore-header hydrated",
+          "value": "explore-header hydrated"
+        }
+      ],
+      "location": {
+        "url": "http://localhost:3090/explore/static/client.js",
+        "lineNumber": 0,
+        "columnNumber": 22290
+      },
+      "time": 5365.098,
+      "pageId": "page@9996d2d8ac236e2965debb70161d547f"
+    },
+    "console:0006": {
+      "type": "console",
+      "messageType": "log",
+      "text": "explore-footer hydrated",
+      "args": [
+        {
+          "preview": "explore-footer hydrated",
+          "value": "explore-footer hydrated"
+        }
+      ],
+      "location": {
+        "url": "http://localhost:3090/explore/static/client.js",
+        "lineNumber": 0,
+        "columnNumber": 23523
+      },
+      "time": 5365.184,
+      "pageId": "page@9996d2d8ac236e2965debb70161d547f"
+    },
+    "console:0007": {
+      "type": "console",
+      "messageType": "log",
+      "text": "explore client ready",
+      "args": [
+        {
+          "preview": "explore client ready",
+          "value": "explore client ready"
+        }
+      ],
+      "location": {
+        "url": "http://localhost:3090/explore/static/client.js",
+        "lineNumber": 0,
+        "columnNumber": 29347
+      },
+      "time": 5365.223,
+      "pageId": "page@9996d2d8ac236e2965debb70161d547f"
+    },
+    "console:0008": {
+      "type": "console",
+      "messageType": "log",
+      "text": "checkout client ready",
+      "args": [
+        {
+          "preview": "checkout client ready",
+          "value": "checkout client ready"
+        }
+      ],
+      "location": {
+        "url": "http://localhost:3090/checkout/static/client.js",
+        "lineNumber": 1,
+        "columnNumber": 9426
+      },
+      "time": 5365.276,
+      "pageId": "page@9996d2d8ac236e2965debb70161d547f"
+    },
+    "console:0009": {
+      "type": "console",
+      "messageType": "log",
+      "text": "decide app hydrated",
+      "args": [
+        {
+          "preview": "decide app hydrated",
+          "value": "decide app hydrated"
+        }
+      ],
+      "location": {
+        "url": "http://localhost:3090/decide/static/client.js",
+        "lineNumber": 0,
+        "columnNumber": 20154
+      },
+      "time": 5370.134,
+      "pageId": "page@9996d2d8ac236e2965debb70161d547f"
+    },
+    "console:0010": {
+      "type": "console",
+      "messageType": "log",
+      "text": "decide client ready",
+      "args": [
+        {
+          "preview": "decide client ready",
+          "value": "decide client ready"
+        }
+      ],
+      "location": {
+        "url": "http://localhost:3090/decide/static/client.js",
+        "lineNumber": 0,
+        "columnNumber": 20195
+      },
+      "time": 5371.042,
+      "pageId": "page@9996d2d8ac236e2965debb70161d547f"
+    },
+    "console:0011": {
+      "type": "console",
+      "messageType": "error",
+      "text": "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+      "args": [],
+      "location": {
+        "url": "http://localhost:3090/checkout/api/cart/item?sku=CL-10-SD",
+        "lineNumber": 0,
+        "columnNumber": 0
+      },
+      "time": 6305.371,
+      "pageId": "page@9996d2d8ac236e2965debb70161d547f"
+    },
+    "console:0012": {
+      "type": "console",
+      "messageType": "log",
+      "text": "explore-header hydrated",
+      "args": [
+        {
+          "preview": "explore-header hydrated",
+          "value": "explore-header hydrated"
+        }
+      ],
+      "location": {
+        "url": "http://localhost:3090/explore/static/client.js",
+        "lineNumber": 0,
+        "columnNumber": 22290
+      },
+      "time": 7021.577,
+      "pageId": "page@9996d2d8ac236e2965debb70161d547f"
+    },
+    "console:0013": {
+      "type": "console",
+      "messageType": "log",
+      "text": "explore-footer hydrated",
+      "args": [
+        {
+          "preview": "explore-footer hydrated",
+          "value": "explore-footer hydrated"
+        }
+      ],
+      "location": {
+        "url": "http://localhost:3090/explore/static/client.js",
+        "lineNumber": 0,
+        "columnNumber": 23523
+      },
+      "time": 7021.724,
+      "pageId": "page@9996d2d8ac236e2965debb70161d547f"
+    },
+    "console:0014": {
+      "type": "console",
+      "messageType": "log",
+      "text": "explore client ready",
+      "args": [
+        {
+          "preview": "explore client ready",
+          "value": "explore client ready"
+        }
+      ],
+      "location": {
+        "url": "http://localhost:3090/explore/static/client.js",
+        "lineNumber": 0,
+        "columnNumber": 29347
+      },
+      "time": 7021.787,
+      "pageId": "page@9996d2d8ac236e2965debb70161d547f"
+    },
+    "console:0015": {
+      "type": "console",
+      "messageType": "log",
+      "text": "decide client ready",
+      "args": [
+        {
+          "preview": "decide client ready",
+          "value": "decide client ready"
+        }
+      ],
+      "location": {
+        "url": "http://localhost:3090/decide/static/client.js",
+        "lineNumber": 0,
+        "columnNumber": 20195
+      },
+      "time": 7021.912,
+      "pageId": "page@9996d2d8ac236e2965debb70161d547f"
+    },
+    "console:0016": {
+      "type": "console",
+      "messageType": "log",
+      "text": "checkout client ready",
+      "args": [
+        {
+          "preview": "checkout client ready",
+          "value": "checkout client ready"
+        }
+      ],
+      "location": {
+        "url": "http://localhost:3090/checkout/static/client.js",
+        "lineNumber": 1,
+        "columnNumber": 9426
+      },
+      "time": 7022.673,
+      "pageId": "page@9996d2d8ac236e2965debb70161d547f"
+    }
+  },
+  "count": 17
+}

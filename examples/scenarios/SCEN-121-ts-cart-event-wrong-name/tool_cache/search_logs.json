@@ -1,0 +1,222 @@
+{
+  "entries": {
+    "log:unknown:0000": {
+      "timestamp": "2026-04-13T05:58:26.865249085Z",
+      "message": "[explore] GET / {}"
+    },
+    "log:unknown:0001": {
+      "timestamp": "2026-04-13T05:58:26.879023252Z",
+      "message": "[explore] GET /explore/api/home {}"
+    },
+    "log:unknown:0002": {
+      "timestamp": "2026-04-13T05:58:26.937251794Z",
+      "message": "[explore] GET /explore/esi/header {}"
+    },
+    "log:unknown:0003": {
+      "timestamp": "2026-04-13T05:58:26.940699669Z",
+      "message": "[explore] GET /explore/esi/recommendations { skus: 'CL-06-MT,AU-02-OG' }"
+    },
+    "log:unknown:0004": {
+      "timestamp": "2026-04-13T05:58:26.949353419Z",
+      "message": "[explore] GET /explore/api/recommendations { skus: 'CL-06-MT,AU-02-OG' }"
+    },
+    "log:unknown:0005": {
+      "timestamp": "2026-04-13T05:58:26.955026252Z",
+      "message": "[explore] GET /explore/esi/footer {}"
+    },
+    "log:unknown:0006": {
+      "timestamp": "2026-04-13T05:58:27.026906085Z",
+      "message": "[checkout] GET /checkout/esi/minicart {}"
+    },
+    "log:unknown:0007": {
+      "timestamp": "2026-04-13T05:58:27.101029710Z",
+      "message": "[checkout] GET /checkout/api/minicart {}"
+    },
+    "log:unknown:0008": {
+      "timestamp": "2026-04-13T05:58:29.686448212Z",
+      "message": "[decide] GET /product/CL-10 { sku: 'CL-10-SD' }"
+    },
+    "log:unknown:0009": {
+      "timestamp": "2026-04-13T05:58:29.751180587Z",
+      "message": "[decide] GET /decide/api/product { id: 'CL-10', sku: 'CL-10-SD' }"
+    },
+    "log:unknown:0010": {
+      "timestamp": "2026-04-13T05:58:29.810841670Z",
+      "message": "[explore] GET /explore/esi/header {}"
+    },
+    "log:unknown:0011": {
+      "timestamp": "2026-04-13T05:58:29.814245587Z",
+      "message": "[checkout] GET /checkout/esi/addtocart { sku: 'CL-10-SD' }"
+    },
+    "log:unknown:0012": {
+      "timestamp": "2026-04-13T05:58:29.820651587Z",
+      "message": "[checkout] GET /checkout/api/addtocart { sku: 'CL-10-SD' }"
+    },
+    "log:unknown:0013": {
+      "timestamp": "2026-04-13T05:58:29.821152462Z",
+      "message": "[explore] GET /explore/esi/recommendations { skus: 'CL-10-SD' }"
+    },
+    "log:unknown:0014": {
+      "timestamp": "2026-04-13T05:58:29.825116378Z",
+      "message": "[explore] GET /explore/esi/footer {}"
+    },
+    "log:unknown:0015": {
+      "timestamp": "2026-04-13T05:58:29.826895587Z",
+      "message": "[explore] GET /explore/api/recommendations { skus: 'CL-10-SD' }"
+    },
+    "log:unknown:0016": {
+      "timestamp": "2026-04-13T05:58:29.838608587Z",
+      "message": "[checkout] GET /checkout/esi/minicart {}"
+    },
+    "log:unknown:0017": {
+      "timestamp": "2026-04-13T05:58:29.840800628Z",
+      "message": "[checkout] GET /checkout/api/minicart {}"
+    },
+    "log:unknown:0018": {
+      "timestamp": "2026-04-13T05:58:32.196332630Z",
+      "message": "[checkout] POST /checkout/api/cart/item { sku: 'CL-10-SD' }"
+    },
+    "log:unknown:0019": {
+      "timestamp": "2026-04-13T05:58:32.296019046Z",
+      "message": "[checkout] GET /checkout/cart {}"
+    },
+    "log:unknown:0020": {
+      "timestamp": "2026-04-13T05:58:32.325115630Z",
+      "message": "[checkout] GET /checkout/api/cart {}"
+    },
+    "log:unknown:0021": {
+      "timestamp": "2026-04-13T05:58:32.388103713Z",
+      "message": "[explore] GET /explore/esi/header {}"
+    },
+    "log:unknown:0022": {
+      "timestamp": "2026-04-13T05:58:32.389340796Z",
+      "message": "[explore] GET /explore/esi/recommendations { skus: '' }"
+    },
+    "log:unknown:0023": {
+      "timestamp": "2026-04-13T05:58:32.400163338Z",
+      "message": "[explore] GET /explore/esi/footer {}"
+    },
+    "log:unknown:0024": {
+      "timestamp": "2026-04-13T05:58:32.434572713Z",
+      "message": "[explore] GET /explore/api/recommendations { skus: '' }"
+    },
+    "log:unknown:0025": {
+      "timestamp": "2026-04-13T05:58:32.461272255Z",
+      "message": "[checkout] GET /checkout/esi/minicart {}"
+    },
+    "log:unknown:0026": {
+      "timestamp": "2026-04-13T05:58:32.469736255Z",
+      "message": "[checkout] GET /checkout/api/minicart {}"
+    },
+    "log:unknown:0027": {
+      "timestamp": "2026-04-13T05:58:52.525686833Z",
+      "message": "[explore] GET / {}"
+    },
+    "log:unknown:0028": {
+      "timestamp": "2026-04-13T05:58:52.528385917Z",
+      "message": "[explore] GET /explore/api/home {}"
+    },
+    "log:unknown:0029": {
+      "timestamp": "2026-04-13T05:58:52.572798542Z",
+      "message": "[explore] GET /explore/esi/header {}"
+    },
+    "log:unknown:0030": {
+      "timestamp": "2026-04-13T05:58:52.575382333Z",
+      "message": "[explore] GET /explore/esi/recommendations { skus: 'CL-06-MT,AU-02-OG' }"
+    },
+    "log:unknown:0031": {
+      "timestamp": "2026-04-13T05:58:52.576223667Z",
+      "message": "[explore] GET /explore/esi/footer {}"
+    },
+    "log:unknown:0032": {
+      "timestamp": "2026-04-13T05:58:52.579319083Z",
+      "message": "[explore] GET /explore/api/recommendations { skus: 'CL-06-MT,AU-02-OG' }"
+    },
+    "log:unknown:0033": {
+      "timestamp": "2026-04-13T05:58:52.617148292Z",
+      "message": "[checkout] GET /checkout/esi/minicart {}"
+    },
+    "log:unknown:0034": {
+      "timestamp": "2026-04-13T05:58:52.628179792Z",
+      "message": "[checkout] GET /checkout/api/minicart {}"
+    },
+    "log:unknown:0035": {
+      "timestamp": "2026-04-13T05:58:54.294478167Z",
+      "message": "[decide] GET /product/CL-10 { sku: 'CL-10-SD' }"
+    },
+    "log:unknown:0036": {
+      "timestamp": "2026-04-13T05:58:54.319857042Z",
+      "message": "[decide] GET /decide/api/product { id: 'CL-10', sku: 'CL-10-SD' }"
+    },
+    "log:unknown:0037": {
+      "timestamp": "2026-04-13T05:58:54.408991001Z",
+      "message": "[explore] GET /explore/esi/header {}"
+    },
+    "log:unknown:0038": {
+      "timestamp": "2026-04-13T05:58:54.436205876Z",
+      "message": "[explore] GET /explore/esi/recommendations { skus: 'CL-10-SD' }"
+    },
+    "log:unknown:0039": {
+      "timestamp": "2026-04-13T05:58:54.464080626Z",
+      "message": "[explore] GET /explore/esi/footer {}"
+    },
+    "log:unknown:0040": {
+      "timestamp": "2026-04-13T05:58:54.478333126Z",
+      "message": "[explore] GET /explore/api/recommendations { skus: 'CL-10-SD' }"
+    },
+    "log:unknown:0041": {
+      "timestamp": "2026-04-13T05:58:54.507755334Z",
+      "message": "[checkout] GET /checkout/esi/addtocart { sku: 'CL-10-SD' }"
+    },
+    "log:unknown:0042": {
+      "timestamp": "2026-04-13T05:58:54.540576418Z",
+      "message": "[checkout] GET /checkout/api/addtocart { sku: 'CL-10-SD' }"
+    },
+    "log:unknown:0043": {
+      "timestamp": "2026-04-13T05:58:54.575330168Z",
+      "message": "[checkout] GET /checkout/esi/minicart {}"
+    },
+    "log:unknown:0044": {
+      "timestamp": "2026-04-13T05:58:54.578822084Z",
+      "message": "[checkout] GET /checkout/api/minicart {}"
+    },
+    "log:unknown:0045": {
+      "timestamp": "2026-04-13T05:59:12.993094718Z",
+      "message": "[checkout] POST /checkout/api/cart/item { sku: 'CL-10-SD' }"
+    },
+    "log:unknown:0046": {
+      "timestamp": "2026-04-13T05:59:13.016226968Z",
+      "message": "[checkout] GET /checkout/cart {}"
+    },
+    "log:unknown:0047": {
+      "timestamp": "2026-04-13T05:59:13.046381135Z",
+      "message": "[checkout] GET /checkout/api/cart {}"
+    },
+    "log:unknown:0048": {
+      "timestamp": "2026-04-13T05:59:13.238824052Z",
+      "message": "[explore] GET /explore/esi/header {}"
+    },
+    "log:unknown:0049": {
+      "timestamp": "2026-04-13T05:59:13.247960843Z",
+      "message": "[explore] GET /explore/esi/recommendations { skus: '' }"
+    },
+    "log:unknown:0050": {
+      "timestamp": "2026-04-13T05:59:13.274501010Z",
+      "message": "[explore] GET /explore/esi/footer {}"
+    },
+    "log:unknown:0051": {
+      "timestamp": "2026-04-13T05:59:13.307864260Z",
+      "message": "[explore] GET /explore/api/recommendations { skus: '' }"
+    },
+    "log:unknown:0052": {
+      "timestamp": "2026-04-13T05:59:13.349437760Z",
+      "message": "[checkout] GET /checkout/esi/minicart {}"
+    },
+    "log:unknown:0053": {
+      "timestamp": "2026-04-13T05:59:13.356217385Z",
+      "message": "[checkout] GET /checkout/api/minicart {}"
+    }
+  },
+  "count": 54,
+  "hint": "Filter by service name or keyword to find relevant log lines"
+}

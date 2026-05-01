@@ -1,0 +1,11 @@
+{
+  "cuj_id": "checkout",
+  "test_title": "happy-path checkout completes successfully",
+  "passed": false,
+  "duration_ms": 44370,
+  "error": {
+    "message": "Error: expect(page).toHaveURL(expected) failed\n\nExpected pattern: /\\/cart\\/checkout\\//\nReceived string:  \"http://localhost:8090/cart\"\nTimeout: 30000ms\n\nCall log:\n  - Expect \"toHaveURL\" with timeout 30000ms\n    33 \u00d7 unexpected value \"http://localhost:8090/cart\"\n",
+    "snippet": "  54 |   await page.screenshot({ path: testInfo.outputPath('step_004-checkout-result.png'), fullPage: true });\n  55 |\n> 56 |   await expect(page).toHaveURL(/\\/cart\\/checkout\\//, { timeout: 30_000 });\n     |                      ^\n  57 |   await expect(page.getByRole('heading', { name: /your order is complete/i })).toBeVisible();\n  58 | });\n  59 |",
+    "location": "***"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "services": [
+    {
+      "name": "frontend",
+      "type": "web",
+      "language": "typescript"
+    },
+    {
+      "name": "checkout",
+      "type": "backend",
+      "language": "go"
+    },
+    {
+      "name": "payment",
+      "type": "backend",
+      "language": "java"
+    },
+    {
+      "name": "cart",
+      "type": "backend",
+      "language": "dotnet"
+    },
+    {
+      "name": "productcatalog",
+      "type": "backend",
+      "language": "go"
+    },
+    {
+      "name": "recommendation",
+      "type": "backend",
+      "language": "python"
+    },
+    {
+      "name": "shipping",
+      "type": "backend",
+      "language": "rust"
+    },
+    {
+      "name": "currency",
+      "type": "backend",
+      "language": "cpp"
+    },
+    {
+      "name": "ad",
+      "type": "backend",
+      "language": "java"
+    },
+    {
+      "name": "email",
+      "type": "backend",
+      "language": "ruby"
+    },
+    {
+      "name": "fraud-detection",
+      "type": "backend",
+      "language": "kotlin"
+    },
+    {
+      "name": "image-provider",
+      "type": "backend",
+      "language": "nginx"
+    },
+    {
+      "name": "accounting",
+      "type": "backend",
+      "language": "go"
+    },
+    {
+      "name": "flagd",
+      "type": "infra",
+      "language": "go"
+    },
+    {
+      "name": "kafka",
+      "type": "infra",
+      "language": "java"
+    },
+    {
+      "name": "opensearch",
+      "type": "infra",
+      "language": "java"
+    },
+    {
+      "name": "prometheus",
+      "type": "infra",
+      "language": "go"
+    },
+    {
+      "name": "jaeger",
+      "type": "infra",
+      "language": "go"
+    },
+    {
+      "name": "otelcol",
+      "type": "infra",
+      "language": "go"
+    },
+    {
+      "name": "fault-proxy",
+      "type": "research",
+      "language": "typescript"
+    }
+  ],
+  "call_graph": {
+    "frontend": [
+      "checkout",
+      "cart",
+      "productcatalog",
+      "recommendation",
+      "currency",
+      "ad",
+      "shipping"
+    ],
+    "checkout": [
+      "payment",
+      "cart",
+      "email",
+      "shipping",
+      "currency",
+      "productcatalog",
+      "accounting"
+    ]
+  },
+  "otel_demo_version": "2.2.0"
+}
