@@ -1,0 +1,16 @@
+{
+  "root_cause": {
+    "component": "checkoutservice",
+    "layer": "backend",
+    "type": "compound",
+    "description": "paymentservice returns errors (flag: paymentFailure=100%); checkoutservice responds with 3000ms artificial delay on /api/checkout",
+    "contributing_factors": [
+      "paymentservice service_error via paymentFailure=100%",
+      "checkoutservice latency via proxy on /api/checkout"
+    ]
+  },
+  "evidence_ids": [
+    "change:paymentservice:0001",
+    "har:req_0110"
+  ]
+}

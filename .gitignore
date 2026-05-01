@@ -9,3 +9,5 @@ build/
 dist/
 results/
 scenarios/
+!examples/scenarios/
+!examples/scenarios/**

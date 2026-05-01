@@ -1,0 +1,9 @@
+{
+  "alert_id": "cujbench-SCEN-121-ts-cart-event-wrong-name",
+  "triggered_at": "2026-04-13T05:59:36.412210+00:00",
+  "severity": "high",
+  "title": "CUJ failure detected: ts-cart",
+  "description": "Playwright CUJ test failed \u2014 expected success criteria not met within timeout",
+  "affected_cuj": "ts-cart",
+  "scenario_id": "SCEN-121-ts-cart-event-wrong-name"
+}

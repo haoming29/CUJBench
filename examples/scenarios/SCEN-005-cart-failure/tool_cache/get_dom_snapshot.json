@@ -1,0 +1,395 @@
+{
+  "snapshot": {
+    "callId": "call@67",
+    "snapshotName": "after@call@67",
+    "pageId": "page@49d8a4795c03f8abd4a09f97a9ee3194",
+    "frameId": "frame@9927b4de27bfde496326e378b3d4ce4a",
+    "frameUrl": "http://localhost:8090/cart",
+    "doctype": "html",
+    "html": [
+      "HTML",
+      {},
+      [
+        "HEAD",
+        {},
+        [
+          [
+            40,
+            0
+          ]
+        ],
+        [
+          [
+            40,
+            1
+          ]
+        ],
+        [
+          [
+            40,
+            2
+          ]
+        ],
+        [
+          [
+            9,
+            1
+          ]
+        ],
+        [
+          [
+            40,
+            5
+          ]
+        ],
+        [
+          [
+            40,
+            6
+          ]
+        ],
+        [
+          [
+            40,
+            7
+          ]
+        ],
+        [
+          [
+            40,
+            8
+          ]
+        ],
+        [
+          "STYLE",
+          {},
+          ".lnRgZN { background-color: rgb(82, 98, 168); color: white; display: inline-block; border: 1px solid rgb(82, 98, 168); padding: 8px 16px; outline: none; font-weight: 700; font-size: 20px; line-height: 27px; border-radius: 10px; height: 62px; cursor: pointer; }\n.jHYSeu { display: inline-block; padding: 8px 16px; outline: none; font-weight: 700; font-size: 20px; line-height: 27px; border-radius: 10px; height: 62px; cursor: pointer; background: none; color: rgb(82, 98, 168); border: none; }\n.rVqYb { display: inline-block; border: 1px solid rgb(82, 98, 168); padding: 8px 16px; outline: none; font-weight: 700; font-size: 20px; line-height: 27px; border-radius: 10px; height: 62px; cursor: pointer; background: none; color: rgb(82, 98, 168); }\n.iMEJeh { position: relative; margin-left: 25px; display: flex; flex-flow: column; align-items: center; justify-content: center; cursor: pointer; }\n.VGQsr { margin-bottom: 3px; }\n.hNIXkU { display: flex; justify-content: flex-end; }\n.gfWsea { display: flex; align-items: center; position: relative; margin-left: 40px; color: rgb(96, 95, 100); }\n.dkitxZ { font-size: 20px; text-align: center; font-weight: 500; position: relative; left: 35px; width: 20px; display: inline-block; }\n.eVaQuc { position: absolute; right: 15px; width: 12px; height: 17px; }\n.hZSdyE { appearance: none; cursor: pointer; display: flex; align-items: center; background: transparent; font-weight: 500; border: 1px solid rgb(46, 36, 55); width: 130px; height: 40px; flex-shrink: 0; padding: 1px 0px 0px 45px; font-size: 16px; border-radius: 10px; }\n.bURecp { background-color: rgb(133, 59, 92); color: white; }\n.hDbLSE { height: 80px; background-color: white; font-size: 15px; color: rgb(180, 178, 187); border-bottom: 1px solid rgb(41, 41, 62); z-index: 1; padding: 0px; }\n@media (min-width: 768px) {\n  .hDbLSE { height: 100px; }\n}\n.jKVmKK { display: flex; justify-content: space-between; align-items: center; width: 100%; height: 100%; padding: 0px 20px; }\n@media (min-width: 768px) {\n  .jKVmKK { padding: 25px 100px; }\n}\n.jrhBox { display: flex; align-items: center; padding: 0px; }\n.exhWxr { width: 280px; height: auto; }\n.dyQGQG { display: flex; height: 60px; }\n.dZpJXX { position: relative; padding: 65px 9%; background-color: rgb(64, 63, 75); }\n.dZpJXX * { color: rgb(255, 255, 255); font-size: 16px; font-weight: 500; }\n.dWhSOZ { position: absolute; bottom: 0px; right: 0px; width: 100px; height: 27px; display: flex; justify-content: center; align-items: center; font-size: 12px; font-weight: 500; color: rgb(255, 255, 255); background: rgb(234, 170, 59); }\n@media (min-width: 768px) {\n  .dWhSOZ { width: 190px; height: 50px; font-size: 16px; }\n}\n.eplOIa { display: grid; grid-template-columns: 1fr; gap: 24px; }\n@media (min-width: 768px) {\n  .eplOIa { grid-template-columns: repeat(3, auto); }\n}\n.ehGCuO { width: 100%; padding: 0px 20px; }\n@media (min-width: 768px) {\n  .ehGCuO { padding: 0px 100px; }\n}\n.hSFzk { display: flex; flex-wrap: wrap; width: 100%; }\n.fVPdiK { width: 100%; }\n@media (min-width: 768px) {\n  .fVPdiK { margin-top: 100px; }\n}\n.eIHEvt { margin-bottom: 20px; }\n@media (min-width: 768px) {\n  .eIHEvt { margin-bottom: 100px; }\n}\n.kohZuw { font-size: 20px; font-weight: 800; }\n@media (min-width: 768px) {\n  .kohZuw { font-size: 58px; }\n}\n@media (max-width: 992px) {\n  .ihPaHd .Home-styled__Content-sc-8aed9b96-2 { width: 100%; }\n}\n.eEiCgJ { display: flex; flex-direction: column; }\n@media (min-width: 768px) {\n  .eEiCgJ { flex-direction: row-reverse; padding-bottom: 38px; background: rgba(64, 63, 75, 0.1); }\n}\n.kbjrmn { width: 100%; height: auto; }\n@media (min-width: 768px) {\n  .gyGfMN { min-width: 50%; }\n}\n.iqfGue { padding: 20px; }\n@media (min-width: 768px) {\n  .iqfGue { display: flex; flex-direction: column; justify-content: center; align-items: start; width: 50%; padding: 100px 160px 100px 100px; }\n}\n.gMJTRb { font-size: 22px; font-weight: 800; }\n@media (min-width: 768px) {\n  .gMJTRb { font-size: 58px; }\n}\n.guuPfU { width: 100%; }\n@media (min-width: 768px) {\n  .guuPfU { width: auto; }\n}\n.boQKJU { display: flex; align-items: center; justify-content: center; position: absolute; top: 9px; left: 15px; width: 15px; height: 15px; font-size: 8px; border-radius: 50%; border: 1px solid rgb(255, 255, 255); color: rgb(255, 255, 255); background: rgb(251, 113, 129); }\n.bWaWLU { text-decoration: none; }\n.KKQiG { width: 100%; height: 150px; background: url(\"\") center center / contain no-repeat; }\n@media (min-width: 768px) {\n  .KKQiG { height: 300px; }\n}\n.gqikix { width: 100%; height: 150px; background: url(\"blob:http://localhost:8090/520f72dd-8da2-48b8-a4dc-ee743349a33e\") center center / contain no-repeat; }\n@media (min-width: 768px) {\n  .gqikix { height: 300px; }\n}\n.gZXDLs { width: 100%; height: 150px; background: url(\"blob:http://localhost:8090/2d9037fd-c3d4-496a-b18c-74bc69777858\") center center / contain no-repeat; }\n@media (min-width: 768px) {\n  .gZXDLs { height: 300px; }\n}\n.gHYNTo { width: 100%; height: 150px; background: url(\"blob:http://localhost:8090/7810052c-5cf2-456c-a7dc-820a1c6c9901\") center center / contain no-repeat; }\n@media (min-width: 768px) {\n  .gHYNTo { height: 300px; }\n}\n.pVpmD { width: 100%; height: 150px; background: url(\"blob:http://localhost:8090/6d88c795-677e-45c1-a670-efbe228ce285\") center center / contain no-repeat; }\n@media (min-width: 768px) {\n  .pVpmD { height: 300px; }\n}\n.leltTf { width: 100%; height: 150px; background: url(\"blob:http://localhost:8090/47c5739e-48fd-4124-8fe5-6435af1aa26c\") center center / contain no-repeat; }\n@media (min-width: 768px) {\n  .leltTf { height: 300px; }\n}\n.croLxI { width: 100%; height: 150px; background: url(\"blob:http://localhost:8090/d500939d-52b1-4c00-8e25-6d17607b05cb\") center center / contain no-repeat; }\n@media (min-width: 768px) {\n  .croLxI { height: 300px; }\n}\n.hWsZSq { width: 100%; height: 150px; background: url(\"blob:http://localhost:8090/c5f8e32b-3806-46f0-a57c-b7bb1ad6b6bd\") center center / contain no-repeat; }\n@media (min-width: 768px) {\n  .hWsZSq { height: 300px; }\n}\n.kMEGJm { width: 100%; height: 150px; background: url(\"blob:http://localhost:8090/1892ac3b-9bf9-4f3c-9b73-e3230880dcc1\") center center / contain no-repeat; }\n@media (min-width: 768px) {\n  .kMEGJm { height: 300px; }\n}\n.dHKxfv { width: 100%; height: 150px; background: url(\"blob:http://localhost:8090/effa4b8f-e02f-491b-bc70-ee5907ccd980\") center center / contain no-repeat; }\n@media (min-width: 768px) {\n  .dHKxfv { height: 300px; }\n}\n.espJTW { width: 100%; height: 150px; background: url(\"blob:http://localhost:8090/aabe63c1-4520-4df4-bb07-f098a50c6402\") center center / contain no-repeat; }\n@media (min-width: 768px) {\n  .espJTW { height: 300px; }\n}\n.bDUBke { width: 100%; height: 150px; background: url(\"blob:http://localhost:8090/0bfbd905-1da7-4221-a8e0-792b57d35bec\") center center / contain no-repeat; }\n@media (min-width: 768px) {\n  .bDUBke { height: 300px; }\n}\n.igfZfl { width: 100%; height: 150px; background: url(\"blob:http://localhost:8090/20dfcfcc-8a05-417c-a42a-87aea9b7d414\") center center / contain no-repeat; }\n@media (min-width: 768px) {\n  .igfZfl { height: 300px; }\n}\n.erMxJb { width: 100%; height: 150px; background: url(\"blob:http://localhost:8090/b89af748-ab03-4464-881d-c770c07e632b\") center center / contain no-repeat; }\n@media (min-width: 768px) {\n  .erMxJb { height: 300px; }\n}\n.jbfXfy { width: 100%; height: 150px; background: url(\"blob:http://localhost:8090/3dc3200a-79e8-4995-9342-3b5d62eeccbb\") center center / contain no-repeat; }\n@media (min-width: 768px) {\n  .jbfXfy { height: 300px; }\n}\n.ngLNp { width: 100%; height: 150px; background: url(\"blob:http://localhost:8090/cb7b5770-2406-4afd-96ab-7bbfcebe12a1\") center center / contain no-repeat; }\n@media (min-width: 768px) {\n  .ngLNp { height: 300px; }\n}\n.eaZBoT { width: 100%; height: 150px; background: url(\"blob:http://localhost:8090/5314574f-8473-4e6a-b770-9a582f6aa49b\") center center / contain no-repeat; }\n@media (min-width: 768px) {\n  .eaZBoT { height: 300px; }\n}\n.cloXxz { width: 100%; height: 150px; background: url(\"blob:http://localhost:8090/8e9fd85f-3531-44ba-add3-b07016c50803\") center center / contain no-repeat; }\n@media (min-width: 768px) {\n  .cloXxz { height: 300px; }\n}\n.dBMVBI { width: 100%; height: 150px; background: url(\"blob:http://localhost:8090/4554c1ae-3c2e-45f5-82c7-8b5c410e2438\") center center / contain no-repeat; }\n@media (min-width: 768px) {\n  .dBMVBI { height: 300px; }\n}\n.cQXJFL { width: 100%; height: 150px; background: url(\"blob:http://localhost:8090/44d53771-ee61-48ba-ba89-6d84fb39c3c9\") center center / contain no-repeat; }\n@media (min-width: 768px) {\n  .cQXJFL { height: 300px; }\n}\n.ZZJb { width: 100%; height: 150px; background: url(\"blob:http://localhost:8090/7a0c1382-8e0e-45f2-ad3c-eaa89fee0855\") center center / contain no-repeat; }\n@media (min-width: 768px) {\n  .ZZJb { height: 300px; }\n}\n.ccjLYr { width: 100%; height: 150px; background: url(\"blob:http://localhost:8090/6aa93cb4-8b17-410a-b643-0a97fceb0bd2\") center center / contain no-repeat; }\n@media (min-width: 768px) {\n  .ccjLYr { height: 300px; }\n}\n.cXEIOM { cursor: pointer; }\n.iZExII { margin: 10px 0px 0px; font-size: 16px; }\n.khLHWI { margin: 0px; font-size: 18px; font-weight: 800; }\n.aMSZX { display: flex; margin: 40px 0px; align-items: center; flex-direction: column; }\n.kqZjGW { display: flex; width: 100%; padding: 0px 20px; flex-direction: column; gap: 24px; }\n@media (min-width: 768px) {\n  .kqZjGW { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; }\n}\n.hVPOla { border-top: 1px dashed; padding: 40px 0px; text-align: center; width: 100%; }\n.OgACB { font-size: 20px; }\n@media (min-width: 768px) {\n  .OgACB { font-size: 40px; }\n}\n.clckuE { position: relative; background-color: rgb(234, 170, 59); font-size: 18px; text-align: center; padding: 48px; }\n.clckuE * { color: rgb(255, 255, 255); margin: 0px; cursor: pointer; }\n.kggOpv { color: black; text-decoration: none; }\n.gTRJsU { display: flex; margin: 40px 0px; align-items: center; flex-direction: column; }\n.giDNBa { border-top: 1px dashed; padding: 40px 0px; text-align: center; width: 100%; }\n.jyhCXf { font-size: 20px; }\n@media (min-width: 768px) {\n  .jyhCXf { font-size: 40px; }\n}\n.lcLdaJ { width: 100%; padding: 20px; margin: 0px 20px 24px; border: 1px solid rgb(46, 36, 55); border-radius: 8px; background: rgb(255, 255, 255); display: grid; gap: 16px; }\n@media (min-width: 768px) {\n  .lcLdaJ { grid-template-columns: 280px 1fr; align-items: center; }\n}\n.ggkIrG { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 12px; }\n.kLDvQE { min-width: 64px; height: 64px; border-radius: 8px; background: rgb(82, 98, 168); color: rgb(255, 255, 255); font-weight: 700; font-size: 24px; display: grid; place-items: center; }\n.hxqEax { color: rgb(234, 170, 59); font-size: 18px; }\n.coNsFu { grid-column: 1 / -1; color: rgb(120, 120, 140); font-size: 14px; }\n.laFefT { display: grid; gap: 8px; }\n.hBbiHn { display: grid; grid-template-columns: 80px 1fr 48px; align-items: center; gap: 8px; }\n.dKxwFh { font-size: 14px; color: rgb(120, 120, 140); }\n.cBYlBt { position: relative; height: 10px; border-radius: 6px; background: rgba(82, 98, 168, 0.3); overflow: hidden; }\n.iBRHsW { position: absolute; left: 0px; top: 0px; height: 100%; background: rgb(82, 98, 168); }\n.qXiGT { font-size: 12px; color: rgb(64, 63, 75); text-align: right; font-variant-numeric: tabular-nums; }\n.gihFfk { display: grid; width: 100%; padding: 0px 20px; margin: 0px; list-style: none; gap: 24px; grid-template-columns: 1fr; }\n@media (min-width: 768px) {\n  .gihFfk { grid-template-columns: repeat(5, 1fr); }\n}\n.eEXNHN { border: 1px solid rgb(46, 36, 55); border-radius: 8px; background: rgb(255, 255, 255); padding: 16px; display: grid; gap: 12px; }\n.jNodPA { display: flex; align-items: center; justify-content: space-between; }\n.kBCbhJ { font-weight: 600; }\n.vlkJQ { margin: 0px; line-height: 1.6; }\n.fhawBC { width: 100%; padding: 20px; margin: 0px 20px 24px; border: 1px solid rgb(46, 36, 55); border-radius: 8px; background: rgb(255, 255, 255); display: grid; gap: 12px; }\n.iCjjZS { margin: 0px; font-size: 20px; color: rgb(64, 63, 75); }\n@media (min-width: 768px) {\n  .iCjjZS { font-size: 18px; }\n}\n.bCBGPY { display: flex; gap: 8px; align-items: center; width: 100%; }\n.hjAGzN { width: 100%; flex: 1 1 0%; min-width: 0px; padding: 10px 12px; border: 1px solid rgb(46, 36, 55); border-radius: 6px; font-size: 16px; outline: none; background: rgb(255, 255, 255); color: rgb(64, 63, 75); }\n.hjAGzN:focus { border-color: rgb(82, 98, 168); box-shadow: rgba(0, 112, 201, 0.15) 0px 0px 0px 3px; }\n.bYVNHC { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }\n.iseFtb { padding: 8px 12px; border: 1px solid rgb(46, 36, 55); border-radius: 6px; background: rgb(255, 255, 255); color: rgb(64, 63, 75); font-size: 14px; cursor: pointer; }\n.iseFtb:hover { border-color: rgb(82, 98, 168); }\n.iseFtb:disabled { opacity: 0.6; cursor: not-allowed; }\n.eTUXKo { padding: 8px 16px; border: none; border-radius: 6px; background: rgb(82, 98, 168); color: rgb(255, 255, 255); font-size: 14px; font-weight: 600; cursor: pointer; }\n.eTUXKo:hover { filter: brightness(1.05); }\n.eTUXKo:disabled { opacity: 0.6; cursor: not-allowed; }\n.larerB { height: 45px; border: 1px solid rgb(46, 36, 55); padding: 10px 16px; border-radius: 8px; position: relative; width: 100px; cursor: pointer; }\n.hMYZCH { position: relative; width: min-content; }\n.dzDajJ { position: absolute; right: 25px; top: 20px; width: 10px; height: 5px; }\n@media (min-width: 768px) {\n  .eVMYgE { padding: 100px; }\n}\n.gsQmzw { display: grid; grid-template-columns: 1fr; gap: 28px; }\n@media (min-width: 768px) {\n  .gsQmzw { grid-template-columns: 40% 60%; }\n}\n.fEJpdx { width: 100%; height: 150px; background: url(\"/images/products/undefined\") center center / contain no-repeat; }\n@media (min-width: 768px) {\n  .fEJpdx { height: 500px; background-position: center top; }\n}\n.hnjpuK { width: 100%; height: 150px; background: url(\"/images/products/SolarSystemColorImager.jpg\") center center / contain no-repeat; }\n@media (min-width: 768px) {\n  .hnjpuK { height: 500px; background-position: center top; }\n}\n.kFQnCp { display: flex; flex-direction: column; gap: 16px; padding: 0px 20px; }\n.gpyzRq { display: flex; align-items: center; gap: 10px; justify-content: center; width: 100%; font-size: 16px; font-weight: 500; }\n@media (min-width: 768px) {\n  .gpyzRq { font-size: 18px; width: 220px; }\n}\n.bdTIFz { font-size: 18px; margin: 0px; }\n@media (min-width: 768px) {\n  .bdTIFz { font-size: 40px; }\n}\n.eVaHTs { margin: 0px; }\n.iyxIfS { margin: 0px; color: rgb(120, 120, 140); font-weight: 500; }\n@media (min-width: 768px) {\n  .iyxIfS { font-size: 18px; }\n}\n.iQxqaq { font-weight: 800; }\n@media (min-width: 768px) {\n  .iQxqaq { font-size: 40px; }\n}\n.kGVDpJ { margin: 24px; }\n@media (min-width: 768px) {\n  .kGVDpJ { margin: 100px; }\n}\n.fpjHeE { display: flex; flex-direction: column; gap: 24px; }\n.hLVYui { margin: 0px; }\n.erEEPt { margin-bottom: 50px; display: flex; flex-direction: column; gap: 5px; align-items: start; }\n@media (min-width: 768px) {\n  .erEEPt { flex-direction: row; justify-content: space-between; align-items: center; }\n}\n.emTfdd { font-weight: 500; color: rgb(251, 113, 129); padding: 0px; }\n@media (min-width: 768px) {\n  .emTfdd { width: inherit; }\n}\n.dwKWqW { display: flex; flex-direction: column; }\n.gWVHqE { display: grid; grid-template-columns: 150px 100px auto; gap: 24px; }\n@media (min-width: 768px) {\n  .gWVHqE { grid-template-columns: 1fr auto auto; }\n}\n.hqhvzs { width: 100%; height: auto; border-radius: 5px; object-fit: contain; }\n@media (min-width: 768px) {\n  .hqhvzs { width: 120px; height: 120px; }\n}\n.iMWxot { display: grid; grid-template-columns: 150px 100px auto; gap: 24px; padding: 24px 0px; align-items: center; border-bottom: 1px solid rgb(120, 120, 140); }\n@media (min-width: 768px) {\n  .iMWxot { grid-template-columns: 1fr auto auto; }\n}\n.hHheNB { display: flex; flex-direction: column; justify-content: space-between; }\n.cDMLnZ { display: flex; align-items: center; gap: 5px; flex-direction: column; cursor: pointer; }\n@media (min-width: 768px) {\n  .cDMLnZ { flex-direction: row; gap: 24px; }\n}\n.igPDxR { display: flex; width: 100%; justify-content: space-between; }\n.isXNNY { display: flex; justify-content: flex-end; padding: 24px 0px; gap: 24px; }\n.ddzYLG { margin: 0px; }\n.jyUnUg { width: -webkit-fill-available; padding: 16px; outline: none; font-weight: 500; font-size: 18px; border-radius: 10px; background: rgb(249, 249, 249); border: 1px solid rgb(202, 202, 202); }\n.ioFItV { font-size: 18px; font-weight: 700; margin: 0px 0px 15px; }\n.fxdhwk { width: 100%; padding: 16px; font-weight: 500; font-size: 18px; border-radius: 10px; background: rgb(249, 249, 249); border: 1px solid rgb(202, 202, 202); }\n.emLjpO { position: relative; margin-bottom: 24px; }\n.abmBE { position: absolute; right: 20px; width: 10px; height: 5px; top: 64px; }\n.hcONiP { display: grid; grid-template-columns: 35% 55%; gap: 10%; }\n.cfldAZ { margin: 0px 0px 24px; }\n.bmNqJX { display: grid; grid-template-columns: 35% 35% 20%; gap: 5%; }\n.bYFfOM { display: flex; justify-content: center; align-items: center; gap: 20px; flex-direction: column-reverse; }\n@media (min-width: 768px) {\n  .bYFfOM { flex-direction: row; justify-content: end; align-items: center; margin-top: 67px; }\n}\n.bOuvFu { padding: 16px 35px; font-weight: 500; width: 100%; }\n@media (min-width: 768px) {\n  .bOuvFu { width: inherit; }\n}"
+        ]
+      ],
+      [
+        "BODY",
+        {},
+        [
+          "DIV",
+          {
+            "id": "__next"
+          },
+          [
+            [
+              9,
+              86
+            ]
+          ],
+          [
+            "MAIN",
+            {},
+            [
+              "DIV",
+              {
+                "class": "Cart-styled__Cart-sc-c1c99b1a-0 kGVDpJ"
+              },
+              [
+                "DIV",
+                {
+                  "class": "Cart-styled__Container-sc-c1c99b1a-1 fpjHeE"
+                },
+                [
+                  "DIV",
+                  {},
+                  [
+                    [
+                      3,
+                      4
+                    ]
+                  ],
+                  [
+                    "SECTION",
+                    {
+                      "class": "CartItems-styled__CartItems-sc-d8f9148b-0 dwKWqW"
+                    },
+                    [
+                      [
+                        7,
+                        1
+                      ]
+                    ],
+                    [
+                      [
+                        9,
+                        114
+                      ]
+                    ],
+                    [
+                      "DIV",
+                      {
+                        "class": "CartItems-styled__DataRow-sc-d8f9148b-7 isXNNY"
+                      },
+                      [
+                        [
+                          9,
+                          116
+                        ]
+                      ],
+                      [
+                        "SPAN",
+                        {
+                          "data-cy": "product-price"
+                        },
+                        [
+                          [
+                            9,
+                            117
+                          ]
+                        ],
+                        [
+                          [
+                            9,
+                            118
+                          ]
+                        ],
+                        "8.99"
+                      ]
+                    ],
+                    [
+                      "DIV",
+                      {
+                        "class": "CartItems-styled__DataRow-sc-d8f9148b-7 isXNNY"
+                      },
+                      [
+                        [
+                          9,
+                          123
+                        ]
+                      ],
+                      [
+                        "H3",
+                        {
+                          "class": "CartItems-styled__TotalText-sc-d8f9148b-8 ddzYLG"
+                        },
+                        [
+                          "SPAN",
+                          {
+                            "data-cy": "product-price"
+                          },
+                          [
+                            [
+                              9,
+                              124
+                            ]
+                          ],
+                          [
+                            [
+                              9,
+                              125
+                            ]
+                          ],
+                          "183.99"
+                        ]
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  [
+                    5,
+                    21
+                  ]
+                ]
+              ],
+              [
+                "SECTION",
+                {
+                  "data-cy": "recommendation-list",
+                  "class": "Recommendations-styled__Recommendations-sc-92bc04bb-0 aMSZX"
+                },
+                [
+                  [
+                    9,
+                    255
+                  ]
+                ],
+                [
+                  "DIV",
+                  {
+                    "class": "Recommendations-styled__ProductList-sc-92bc04bb-1 kqZjGW"
+                  },
+                  [
+                    "A",
+                    {
+                      "class": "ProductCard-styled__Link-sc-887ce4c0-0 bWaWLU",
+                      "href": "/product/2ZYFJ3GM2N"
+                    },
+                    [
+                      "DIV",
+                      {
+                        "data-cy": "product-card",
+                        "class": "ProductCard-styled__ProductCard-sc-887ce4c0-2 cXEIOM"
+                      },
+                      [
+                        "DIV",
+                        {
+                          "class": "ProductCard-styled__Image-sc-887ce4c0-1 ZZJb"
+                        }
+                      ],
+                      [
+                        "DIV",
+                        {},
+                        [
+                          "P",
+                          {
+                            "class": "ProductCard-styled__ProductName-sc-887ce4c0-3 iZExII"
+                          },
+                          "Roof Binoculars"
+                        ],
+                        [
+                          "P",
+                          {
+                            "class": "ProductCard-styled__ProductPrice-sc-887ce4c0-4 khLHWI"
+                          },
+                          [
+                            "SPAN",
+                            {
+                              "data-cy": "product-price"
+                            },
+                            "$",
+                            " ",
+                            "209.95"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ],
+                  [
+                    [
+                      5,
+                      25
+                    ]
+                  ],
+                  [
+                    "A",
+                    {
+                      "class": "ProductCard-styled__Link-sc-887ce4c0-0 bWaWLU",
+                      "href": "/product/HQTGWGPNH4"
+                    },
+                    [
+                      "DIV",
+                      {
+                        "data-cy": "product-card",
+                        "class": "ProductCard-styled__ProductCard-sc-887ce4c0-2 cXEIOM"
+                      },
+                      [
+                        "DIV",
+                        {
+                          "class": "ProductCard-styled__Image-sc-887ce4c0-1 ccjLYr"
+                        }
+                      ],
+                      [
+                        "DIV",
+                        {},
+                        [
+                          "P",
+                          {
+                            "class": "ProductCard-styled__ProductName-sc-887ce4c0-3 iZExII"
+                          },
+                          "The Comet Book"
+                        ],
+                        [
+                          "P",
+                          {
+                            "class": "ProductCard-styled__ProductPrice-sc-887ce4c0-4 khLHWI"
+                          },
+                          [
+                            "SPAN",
+                            {
+                              "data-cy": "product-price"
+                            },
+                            "$",
+                            " ",
+                            "0.99"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ],
+                  [
+                    "A",
+                    {
+                      "class": "ProductCard-styled__Link-sc-887ce4c0-0 bWaWLU",
+                      "href": "/product/6E92ZMYYFZ"
+                    },
+                    [
+                      "DIV",
+                      {
+                        "data-cy": "product-card",
+                        "class": "ProductCard-styled__ProductCard-sc-887ce4c0-2 cXEIOM"
+                      },
+                      [
+                        "DIV",
+                        {
+                          "class": "ProductCard-styled__Image-sc-887ce4c0-1 cQXJFL"
+                        }
+                      ],
+                      [
+                        "DIV",
+                        {},
+                        [
+                          "P",
+                          {
+                            "class": "ProductCard-styled__ProductName-sc-887ce4c0-3 iZExII"
+                          },
+                          "Solar Filter"
+                        ],
+                        [
+                          "P",
+                          {
+                            "class": "ProductCard-styled__ProductPrice-sc-887ce4c0-4 khLHWI"
+                          },
+                          [
+                            "SPAN",
+                            {
+                              "data-cy": "product-price"
+                            },
+                            "$",
+                            " ",
+                            "69.95"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ],
+          [
+            [
+              8,
+              4
+            ]
+          ]
+        ],
+        [
+          [
+            8,
+            8
+          ]
+        ],
+        [
+          [
+            22,
+            13
+          ]
+        ]
+      ]
+    ],
+    "viewport": {
+      "width": 1280,
+      "height": 720
+    },
+    "timestamp": 25371.081,
+    "wallTime": 1776056545050,
+    "collectionTime": 2.7000000029802322,
+    "resourceOverrides": [],
+    "isMainFrame": true
+  }
+}

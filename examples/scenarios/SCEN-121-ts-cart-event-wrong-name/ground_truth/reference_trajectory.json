@@ -1,0 +1,53 @@
+{
+  "mandatory_steps": [
+    {
+      "tool": "get_cuj_report",
+      "reasoning": "The cart CUJ failed waiting for a cart line item after add-to-cart and navigation to /checkout/cart."
+    },
+    {
+      "tool": "get_browser_console",
+      "reasoning": "The browser console recorded an event dispatch with eventType checkout:cart_updated. Evidence: console:0011"
+    },
+    {
+      "tool": "get_network_requests",
+      "reasoning": "POST /checkout/api/cart/item?sku=CL-10-SD returned HTTP 200, showing the user action reached the cart API. Evidence: har:req_0076"
+    }
+  ],
+  "cross_modal_links": [],
+  "acceptable_exploration": [
+    "view_screenshot",
+    "get_dom_snapshot",
+    "get_frontend_spans",
+    "get_traces",
+    "search_logs"
+  ],
+  "distractors": [
+    "External CDN image/font requests are expected and are not the root cause unless tied to the failed assertion.",
+    "Browser OTel script 500s can occur in some captures and should not override the specific CUJ failure signal.",
+    "Scenario names and IDs are not evidence."
+  ],
+  "diagnostic_notes": {
+    "mandatory_steps_from_review": [
+      "The cart CUJ failed waiting for a cart line item after add-to-cart and navigation to /checkout/cart.",
+      "The browser console recorded an event dispatch with eventType checkout:cart_updated. Evidence: console:0011",
+      "POST /checkout/api/cart/item?sku=CL-10-SD returned HTTP 200, showing the user action reached the cart API. Evidence: har:req_0076"
+    ],
+    "acceptable_exploration_from_review": [
+      "view_screenshot",
+      "get_dom_snapshot",
+      "get_frontend_spans",
+      "get_traces",
+      "search_logs"
+    ],
+    "ordering_constraints_from_review": [
+      "Start from the CUJ failure and browser-visible runtime evidence.",
+      "Do not use the scenario folder name as diagnostic evidence.",
+      "Use maintained scenario contract details only as post-review promotion context when runtime evidence cannot distinguish dispatch-side from listener-side defects."
+    ]
+  },
+  "annotation_source": {
+    "type": "tractor_store_senior_review_promotion",
+    "senior_review": "annotations/reviews/SCEN-121-ts-cart-event-wrong-name/senior_review.json",
+    "final_suggestion": "annotations/final/SCEN-121-ts-cart-event-wrong-name/annotation_suggestion.json"
+  }
+}

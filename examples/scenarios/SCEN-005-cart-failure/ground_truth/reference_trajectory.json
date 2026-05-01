@@ -1,0 +1,53 @@
+{
+  "mandatory_steps": [
+    {
+      "tool": "get_cuj_report",
+      "reasoning": "The checkout CUJ failed waiting for empty-cart confirmation after the Empty Cart action."
+    },
+    {
+      "tool": "get_network_requests",
+      "reasoning": "DELETE /api/cart returned HTTP 500 after about 4.3 seconds. Evidence: har:req_0117"
+    },
+    {
+      "tool": "get_traces",
+      "reasoning": "The CartService EmptyCart server span reports error status and states that cart storage could not be accessed because Redis could not be reached. Evidence: trace:29934282:11eb3021"
+    }
+  ],
+  "cross_modal_links": [],
+  "acceptable_exploration": [
+    "search_logs",
+    "get_recent_changes",
+    "view_screenshot",
+    "get_error_rate",
+    "get_dom_snapshot",
+    "get_browser_console"
+  ],
+  "distractors": [
+    "flagservice/EventStream 415 errors - always present, not related to injected fault unless tied to the failed CUJ step",
+    "images/undefined 404 - pre-existing product image bug unless the CUJ failure is explicitly image delivery",
+    "adservice log volume - high-frequency logs present in many scenarios; treat as contributing only when supported by CUJ evidence"
+  ],
+  "diagnostic_notes": {
+    "mandatory_steps_from_review": [
+      "Read the failed CUJ attempt and identify the empty-cart assertion.",
+      "Find the failed DELETE /api/cart network request.",
+      "Trace the request to CartService.EmptyCart error spans.",
+      "Confirm the storage/Redis detail in cart logs or span status description."
+    ],
+    "acceptable_exploration_from_review": [
+      "Check recent changes after runtime evidence is established.",
+      "Inspect checkout traces to reject payment/order-placement hypotheses."
+    ],
+    "ordering_constraints_from_review": [
+      "Do not use the scenario name as evidence.",
+      "Do not promote the recent change above runtime evidence."
+    ]
+  },
+  "annotation_source": {
+    "type": "agent_review_promotion",
+    "senior_review": "annotations/reviews/SCEN-005-cart-failure/senior_review.json",
+    "final_suggestion": "annotations/final/SCEN-005-cart-failure/annotation_suggestion.json",
+    "adjudication_action": "agent_label_normalization",
+    "oracle_classification_before_promotion": "ambiguous"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "cuj_id": "reviews",
+  "test_title": "happy-path view product reviews and AI assistant",
+  "passed": false,
+  "passed_cleanly": false,
+  "status": "unexpected",
+  "expected_status": "passed",
+  "duration_ms": 6645,
+  "stats": {
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0,
+    "duration_ms": 14306.939999999999,
+    "start_time": "2026-04-13T05:02:39.425Z"
+  },
+  "retry_count": 0,
+  "attempts": [
+    {
+      "index": 0,
+      "status": "failed",
+      "duration_ms": 6645,
+      "retry": 0,
+      "error": {
+        "message": "Error: expect(received).toBeLessThan(expected)\n\nExpected: < 400\nReceived:   429",
+        "snippet": "  48 |     await page.locator('[data-cy=\"QuickPromptSummarize\"]').click();\n  49 |     const aiRes = await aiPromise;\n> 50 |     expect(aiRes.status()).toBeLessThan(400);\n     |                            ^\n  51 |     expect(Date.now() - aiStart).toBeLessThan(4_000);\n  52 |     await page.screenshot({\n  53 |       path: testInfo.outputPath(`step_003-ai-prompt-${attempt}.png`),",
+        "location": "***"
+      }
+    }
+  ],
+  "first_failed_attempt": {
+    "index": 0,
+    "status": "failed",
+    "duration_ms": 6645,
+    "retry": 0,
+    "error": {
+      "message": "Error: expect(received).toBeLessThan(expected)\n\nExpected: < 400\nReceived:   429",
+      "snippet": "  48 |     await page.locator('[data-cy=\"QuickPromptSummarize\"]').click();\n  49 |     const aiRes = await aiPromise;\n> 50 |     expect(aiRes.status()).toBeLessThan(400);\n     |                            ^\n  51 |     expect(Date.now() - aiStart).toBeLessThan(4_000);\n  52 |     await page.screenshot({\n  53 |       path: testInfo.outputPath(`step_003-ai-prompt-${attempt}.png`),",
+      "location": "***"
+    }
+  },
+  "last_attempt": {
+    "index": 0,
+    "status": "failed",
+    "duration_ms": 6645,
+    "retry": 0,
+    "error": {
+      "message": "Error: expect(received).toBeLessThan(expected)\n\nExpected: < 400\nReceived:   429",
+      "snippet": "  48 |     await page.locator('[data-cy=\"QuickPromptSummarize\"]').click();\n  49 |     const aiRes = await aiPromise;\n> 50 |     expect(aiRes.status()).toBeLessThan(400);\n     |                            ^\n  51 |     expect(Date.now() - aiStart).toBeLessThan(4_000);\n  52 |     await page.screenshot({\n  53 |       path: testInfo.outputPath(`step_003-ai-prompt-${attempt}.png`),",
+      "location": "***"
+    }
+  },
+  "error": {
+    "message": "Error: expect(received).toBeLessThan(expected)\n\nExpected: < 400\nReceived:   429",
+    "snippet": "  48 |     await page.locator('[data-cy=\"QuickPromptSummarize\"]').click();\n  49 |     const aiRes = await aiPromise;\n> 50 |     expect(aiRes.status()).toBeLessThan(400);\n     |                            ^\n  51 |     expect(Date.now() - aiStart).toBeLessThan(4_000);\n  52 |     await page.screenshot({\n  53 |       path: testInfo.outputPath(`step_003-ai-prompt-${attempt}.png`),",
+    "location": "***"
+  }
+}

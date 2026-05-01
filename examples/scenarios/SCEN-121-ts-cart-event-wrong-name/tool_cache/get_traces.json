@@ -1,0 +1,1034 @@
+{
+  "traces": {
+    "0bcb8b461fc043c40c2cc19afa96cac9": {
+      "traceID": "0bcb8b461fc043c40c2cc19afa96cac9",
+      "spans": {
+        "trace:0bcb8b46:75283755": {
+          "traceID": "0bcb8b461fc043c40c2cc19afa96cac9",
+          "spanID": "75283755b34e27a1",
+          "operationName": "HTTP POST",
+          "references": [],
+          "startTime": 1776059936006000,
+          "duration": 17074000,
+          "tags": [
+            {
+              "key": "component",
+              "type": "string",
+              "value": "fetch"
+            },
+            {
+              "key": "http.method",
+              "type": "string",
+              "value": "POST"
+            },
+            {
+              "key": "http.url",
+              "type": "string",
+              "value": "http://localhost:3090/checkout/api/cart/item?sku=CL-10-SD"
+            },
+            {
+              "key": "http.status_code",
+              "type": "int64",
+              "value": 200
+            },
+            {
+              "key": "http.status_text",
+              "type": "string",
+              "value": "OK"
+            },
+            {
+              "key": "http.host",
+              "type": "string",
+              "value": "localhost:3090"
+            },
+            {
+              "key": "http.scheme",
+              "type": "string",
+              "value": "http"
+            },
+            {
+              "key": "http.user_agent",
+              "type": "string",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.7727.15 Safari/537.36"
+            },
+            {
+              "key": "http.response_content_length",
+              "type": "int64",
+              "value": 16
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "client"
+            },
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            }
+          ],
+          "logs": [
+            {
+              "timestamp": 1776059936008400,
+              "fields": [
+                {
+                  "key": "event",
+                  "type": "string",
+                  "value": "fetchStart"
+                }
+              ]
+            },
+            {
+              "timestamp": 1776059936008400,
+              "fields": [
+                {
+                  "key": "event",
+                  "type": "string",
+                  "value": "domainLookupStart"
+                }
+              ]
+            },
+            {
+              "timestamp": 1776059936008400,
+              "fields": [
+                {
+                  "key": "event",
+                  "type": "string",
+                  "value": "domainLookupEnd"
+                }
+              ]
+            },
+            {
+              "timestamp": 1776059936008400,
+              "fields": [
+                {
+                  "key": "event",
+                  "type": "string",
+                  "value": "connectStart"
+                }
+              ]
+            },
+            {
+              "timestamp": 1776059936008400,
+              "fields": [
+                {
+                  "key": "event",
+                  "type": "string",
+                  "value": "connectEnd"
+                }
+              ]
+            },
+            {
+              "timestamp": 1776059936019400,
+              "fields": [
+                {
+                  "key": "event",
+                  "type": "string",
+                  "value": "requestStart"
+                }
+              ]
+            },
+            {
+              "timestamp": 1776059953070500,
+              "fields": [
+                {
+                  "key": "event",
+                  "type": "string",
+                  "value": "responseStart"
+                }
+              ]
+            },
+            {
+              "timestamp": 1776059953075800,
+              "fields": [
+                {
+                  "key": "event",
+                  "type": "string",
+                  "value": "responseEnd"
+                }
+              ]
+            }
+          ],
+          "processID": "p1",
+          "warnings": null
+        },
+        "trace:0bcb8b46:f0bbcd27": {
+          "traceID": "0bcb8b461fc043c40c2cc19afa96cac9",
+          "spanID": "f0bbcd27309983ec",
+          "operationName": "POST",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "0bcb8b461fc043c40c2cc19afa96cac9",
+              "spanID": "55410e053621ae4a"
+            }
+          ],
+          "startTime": 1776059952946000,
+          "duration": 51055,
+          "tags": [
+            {
+              "key": "http.url",
+              "type": "string",
+              "value": "http://localhost:3003/checkout/api/cart/item?sku=CL-10-SD"
+            },
+            {
+              "key": "http.method",
+              "type": "string",
+              "value": "POST"
+            },
+            {
+              "key": "http.target",
+              "type": "string",
+              "value": "/checkout/api/cart/item?sku=CL-10-SD"
+            },
+            {
+              "key": "net.peer.name",
+              "type": "string",
+              "value": "localhost"
+            },
+            {
+              "key": "http.host",
+              "type": "string",
+              "value": "localhost:3003"
+            },
+            {
+              "key": "http.user_agent",
+              "type": "string",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.7727.15 Safari/537.36"
+            },
+            {
+              "key": "net.peer.ip",
+              "type": "string",
+              "value": "127.0.0.1"
+            },
+            {
+              "key": "net.peer.port",
+              "type": "int64",
+              "value": 3003
+            },
+            {
+              "key": "http.response_content_length_uncompressed",
+              "type": "int64",
+              "value": 16
+            },
+            {
+              "key": "http.status_code",
+              "type": "int64",
+              "value": 200
+            },
+            {
+              "key": "http.status_text",
+              "type": "string",
+              "value": "OK"
+            },
+            {
+              "key": "http.flavor",
+              "type": "string",
+              "value": "1.1"
+            },
+            {
+              "key": "net.transport",
+              "type": "string",
+              "value": "ip_tcp"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "client"
+            },
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            }
+          ],
+          "logs": [],
+          "processID": "p2",
+          "warnings": null
+        },
+        "trace:0bcb8b46:11c69992": {
+          "traceID": "0bcb8b461fc043c40c2cc19afa96cac9",
+          "spanID": "11c699924661886d",
+          "operationName": "POST",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "0bcb8b461fc043c40c2cc19afa96cac9",
+              "spanID": "75283755b34e27a1"
+            }
+          ],
+          "startTime": 1776059952930000,
+          "duration": 69888,
+          "tags": [
+            {
+              "key": "http.url",
+              "type": "string",
+              "value": "http://tractor-store:3000/checkout/api/cart/item?sku=CL-10-SD"
+            },
+            {
+              "key": "http.host",
+              "type": "string",
+              "value": "tractor-store:3000"
+            },
+            {
+              "key": "net.host.name",
+              "type": "string",
+              "value": "tractor-store"
+            },
+            {
+              "key": "http.method",
+              "type": "string",
+              "value": "POST"
+            },
+            {
+              "key": "http.scheme",
+              "type": "string",
+              "value": "http"
+            },
+            {
+              "key": "http.target",
+              "type": "string",
+              "value": "/checkout/api/cart/item?sku=CL-10-SD"
+            },
+            {
+              "key": "http.user_agent",
+              "type": "string",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.7727.15 Safari/537.36"
+            },
+            {
+              "key": "http.request_content_length_uncompressed",
+              "type": "int64",
+              "value": 0
+            },
+            {
+              "key": "http.flavor",
+              "type": "string",
+              "value": "1.1"
+            },
+            {
+              "key": "net.transport",
+              "type": "string",
+              "value": "ip_tcp"
+            },
+            {
+              "key": "net.host.ip",
+              "type": "string",
+              "value": "::ffff:172.21.0.4"
+            },
+            {
+              "key": "net.host.port",
+              "type": "int64",
+              "value": 3000
+            },
+            {
+              "key": "net.peer.ip",
+              "type": "string",
+              "value": "::ffff:172.21.0.5"
+            },
+            {
+              "key": "net.peer.port",
+              "type": "int64",
+              "value": 53956
+            },
+            {
+              "key": "http.status_code",
+              "type": "int64",
+              "value": 200
+            },
+            {
+              "key": "http.status_text",
+              "type": "string",
+              "value": "OK"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "server"
+            },
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            }
+          ],
+          "logs": [],
+          "processID": "p2",
+          "warnings": null
+        },
+        "trace:0bcb8b46:55410e05": {
+          "traceID": "0bcb8b461fc043c40c2cc19afa96cac9",
+          "spanID": "55410e053621ae4a",
+          "operationName": "middleware - <anonymous>",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "0bcb8b461fc043c40c2cc19afa96cac9",
+              "spanID": "11c699924661886d"
+            }
+          ],
+          "startTime": 1776059952941000,
+          "duration": 58638,
+          "tags": [
+            {
+              "key": "router.name",
+              "type": "string",
+              "value": "<anonymous>"
+            },
+            {
+              "key": "router.version",
+              "type": "string",
+              "value": "2.2.0"
+            },
+            {
+              "key": "router.type",
+              "type": "string",
+              "value": "middleware"
+            },
+            {
+              "key": "http.route",
+              "type": "string",
+              "value": "/checkout"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            },
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            }
+          ],
+          "logs": [],
+          "processID": "p3",
+          "warnings": null
+        },
+        "trace:0bcb8b46:d726342e": {
+          "traceID": "0bcb8b461fc043c40c2cc19afa96cac9",
+          "spanID": "d726342e31d291ac",
+          "operationName": "tcp.connect",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "0bcb8b461fc043c40c2cc19afa96cac9",
+              "spanID": "f0bbcd27309983ec"
+            }
+          ],
+          "startTime": 1776059952953000,
+          "duration": 10198,
+          "tags": [
+            {
+              "key": "net.transport",
+              "type": "string",
+              "value": "ip_tcp"
+            },
+            {
+              "key": "net.peer.name",
+              "type": "string",
+              "value": "localhost"
+            },
+            {
+              "key": "net.peer.port",
+              "type": "string",
+              "value": "3003"
+            },
+            {
+              "key": "net.peer.ip",
+              "type": "string",
+              "value": "127.0.0.1"
+            },
+            {
+              "key": "net.host.ip",
+              "type": "string",
+              "value": "127.0.0.1"
+            },
+            {
+              "key": "net.host.port",
+              "type": "int64",
+              "value": 48274
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            },
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            }
+          ],
+          "logs": [],
+          "processID": "p4",
+          "warnings": null
+        },
+        "trace:0bcb8b46:22d6e8e7": {
+          "traceID": "0bcb8b461fc043c40c2cc19afa96cac9",
+          "spanID": "22d6e8e7ef865f5d",
+          "operationName": "POST",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "0bcb8b461fc043c40c2cc19afa96cac9",
+              "spanID": "f0bbcd27309983ec"
+            }
+          ],
+          "startTime": 1776059952965000,
+          "duration": 33715,
+          "tags": [
+            {
+              "key": "http.url",
+              "type": "string",
+              "value": "http://localhost:3003/checkout/api/cart/item?sku=CL-10-SD"
+            },
+            {
+              "key": "http.host",
+              "type": "string",
+              "value": "localhost:3003"
+            },
+            {
+              "key": "net.host.name",
+              "type": "string",
+              "value": "localhost"
+            },
+            {
+              "key": "http.method",
+              "type": "string",
+              "value": "POST"
+            },
+            {
+              "key": "http.scheme",
+              "type": "string",
+              "value": "http"
+            },
+            {
+              "key": "http.target",
+              "type": "string",
+              "value": "/checkout/api/cart/item?sku=CL-10-SD"
+            },
+            {
+              "key": "http.user_agent",
+              "type": "string",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.7727.15 Safari/537.36"
+            },
+            {
+              "key": "http.request_content_length_uncompressed",
+              "type": "int64",
+              "value": 0
+            },
+            {
+              "key": "http.flavor",
+              "type": "string",
+              "value": "1.1"
+            },
+            {
+              "key": "net.transport",
+              "type": "string",
+              "value": "ip_tcp"
+            },
+            {
+              "key": "net.host.ip",
+              "type": "string",
+              "value": "::ffff:127.0.0.1"
+            },
+            {
+              "key": "net.host.port",
+              "type": "int64",
+              "value": 3003
+            },
+            {
+              "key": "net.peer.ip",
+              "type": "string",
+              "value": "::ffff:127.0.0.1"
+            },
+            {
+              "key": "net.peer.port",
+              "type": "int64",
+              "value": 48274
+            },
+            {
+              "key": "http.status_code",
+              "type": "int64",
+              "value": 200
+            },
+            {
+              "key": "http.status_text",
+              "type": "string",
+              "value": "OK"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "server"
+            },
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            }
+          ],
+          "logs": [],
+          "processID": "p5",
+          "warnings": [
+            "clock skew adjustment disabled; not applying calculated delta of -10.329938ms"
+          ]
+        }
+      },
+      "processes": {
+        "p1": {
+          "serviceName": "tractor-store-browser",
+          "tags": [
+            {
+              "key": "otel.library.name",
+              "type": "string",
+              "value": "@opentelemetry/instrumentation-fetch"
+            },
+            {
+              "key": "otel.library.version",
+              "type": "string",
+              "value": "0.52.1"
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "type": "string",
+              "value": "webjs"
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "type": "string",
+              "value": "opentelemetry"
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "type": "string",
+              "value": "1.30.1"
+            }
+          ]
+        },
+        "p2": {
+          "serviceName": "tractor-store",
+          "tags": [
+            {
+              "key": "container.id",
+              "type": "string",
+              "value": "653fd7dbbc5b3b517cf7631f1677f89db13c4f3ad4f17ed3acc58a96a64d745a"
+            },
+            {
+              "key": "host.arch",
+              "type": "string",
+              "value": "arm64"
+            },
+            {
+              "key": "host.name",
+              "type": "string",
+              "value": "653fd7dbbc5b"
+            },
+            {
+              "key": "os.type",
+              "type": "string",
+              "value": "linux"
+            },
+            {
+              "key": "os.version",
+              "type": "string",
+              "value": "5.15.49-linuxkit-pr"
+            },
+            {
+              "key": "otel.library.name",
+              "type": "string",
+              "value": "@opentelemetry/instrumentation-http"
+            },
+            {
+              "key": "otel.library.version",
+              "type": "string",
+              "value": "0.214.0"
+            },
+            {
+              "key": "process.command",
+              "type": "string",
+              "value": "/app/integration/src/server.js"
+            },
+            {
+              "key": "process.command_args",
+              "type": "string",
+              "value": "[\"/usr/local/bin/node\",\"/app/integration/src/server.js\"]"
+            },
+            {
+              "key": "process.executable.name",
+              "type": "string",
+              "value": "node"
+            },
+            {
+              "key": "process.executable.path",
+              "type": "string",
+              "value": "/usr/local/bin/node"
+            },
+            {
+              "key": "process.owner",
+              "type": "string",
+              "value": "root"
+            },
+            {
+              "key": "process.pid",
+              "type": "int64",
+              "value": 119
+            },
+            {
+              "key": "process.runtime.description",
+              "type": "string",
+              "value": "Node.js"
+            },
+            {
+              "key": "process.runtime.name",
+              "type": "string",
+              "value": "nodejs"
+            },
+            {
+              "key": "process.runtime.version",
+              "type": "string",
+              "value": "22.21.1"
+            },
+            {
+              "key": "service.instance.id",
+              "type": "string",
+              "value": "e91bc428-3afb-454d-981b-a6e712aad8d7"
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "type": "string",
+              "value": "nodejs"
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "type": "string",
+              "value": "opentelemetry"
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "type": "string",
+              "value": "2.6.1"
+            }
+          ]
+        },
+        "p3": {
+          "serviceName": "tractor-store",
+          "tags": [
+            {
+              "key": "container.id",
+              "type": "string",
+              "value": "653fd7dbbc5b3b517cf7631f1677f89db13c4f3ad4f17ed3acc58a96a64d745a"
+            },
+            {
+              "key": "host.arch",
+              "type": "string",
+              "value": "arm64"
+            },
+            {
+              "key": "host.name",
+              "type": "string",
+              "value": "653fd7dbbc5b"
+            },
+            {
+              "key": "os.type",
+              "type": "string",
+              "value": "linux"
+            },
+            {
+              "key": "os.version",
+              "type": "string",
+              "value": "5.15.49-linuxkit-pr"
+            },
+            {
+              "key": "otel.library.name",
+              "type": "string",
+              "value": "@opentelemetry/instrumentation-router"
+            },
+            {
+              "key": "otel.library.version",
+              "type": "string",
+              "value": "0.58.0"
+            },
+            {
+              "key": "process.command",
+              "type": "string",
+              "value": "/app/integration/src/server.js"
+            },
+            {
+              "key": "process.command_args",
+              "type": "string",
+              "value": "[\"/usr/local/bin/node\",\"/app/integration/src/server.js\"]"
+            },
+            {
+              "key": "process.executable.name",
+              "type": "string",
+              "value": "node"
+            },
+            {
+              "key": "process.executable.path",
+              "type": "string",
+              "value": "/usr/local/bin/node"
+            },
+            {
+              "key": "process.owner",
+              "type": "string",
+              "value": "root"
+            },
+            {
+              "key": "process.pid",
+              "type": "int64",
+              "value": 119
+            },
+            {
+              "key": "process.runtime.description",
+              "type": "string",
+              "value": "Node.js"
+            },
+            {
+              "key": "process.runtime.name",
+              "type": "string",
+              "value": "nodejs"
+            },
+            {
+              "key": "process.runtime.version",
+              "type": "string",
+              "value": "22.21.1"
+            },
+            {
+              "key": "service.instance.id",
+              "type": "string",
+              "value": "e91bc428-3afb-454d-981b-a6e712aad8d7"
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "type": "string",
+              "value": "nodejs"
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "type": "string",
+              "value": "opentelemetry"
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "type": "string",
+              "value": "2.6.1"
+            }
+          ]
+        },
+        "p4": {
+          "serviceName": "tractor-store",
+          "tags": [
+            {
+              "key": "container.id",
+              "type": "string",
+              "value": "653fd7dbbc5b3b517cf7631f1677f89db13c4f3ad4f17ed3acc58a96a64d745a"
+            },
+            {
+              "key": "host.arch",
+              "type": "string",
+              "value": "arm64"
+            },
+            {
+              "key": "host.name",
+              "type": "string",
+              "value": "653fd7dbbc5b"
+            },
+            {
+              "key": "os.type",
+              "type": "string",
+              "value": "linux"
+            },
+            {
+              "key": "os.version",
+              "type": "string",
+              "value": "5.15.49-linuxkit-pr"
+            },
+            {
+              "key": "otel.library.name",
+              "type": "string",
+              "value": "@opentelemetry/instrumentation-net"
+            },
+            {
+              "key": "otel.library.version",
+              "type": "string",
+              "value": "0.58.0"
+            },
+            {
+              "key": "process.command",
+              "type": "string",
+              "value": "/app/integration/src/server.js"
+            },
+            {
+              "key": "process.command_args",
+              "type": "string",
+              "value": "[\"/usr/local/bin/node\",\"/app/integration/src/server.js\"]"
+            },
+            {
+              "key": "process.executable.name",
+              "type": "string",
+              "value": "node"
+            },
+            {
+              "key": "process.executable.path",
+              "type": "string",
+              "value": "/usr/local/bin/node"
+            },
+            {
+              "key": "process.owner",
+              "type": "string",
+              "value": "root"
+            },
+            {
+              "key": "process.pid",
+              "type": "int64",
+              "value": 119
+            },
+            {
+              "key": "process.runtime.description",
+              "type": "string",
+              "value": "Node.js"
+            },
+            {
+              "key": "process.runtime.name",
+              "type": "string",
+              "value": "nodejs"
+            },
+            {
+              "key": "process.runtime.version",
+              "type": "string",
+              "value": "22.21.1"
+            },
+            {
+              "key": "service.instance.id",
+              "type": "string",
+              "value": "e91bc428-3afb-454d-981b-a6e712aad8d7"
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "type": "string",
+              "value": "nodejs"
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "type": "string",
+              "value": "opentelemetry"
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "type": "string",
+              "value": "2.6.1"
+            }
+          ]
+        },
+        "p5": {
+          "serviceName": "tractor-store",
+          "tags": [
+            {
+              "key": "container.id",
+              "type": "string",
+              "value": "653fd7dbbc5b3b517cf7631f1677f89db13c4f3ad4f17ed3acc58a96a64d745a"
+            },
+            {
+              "key": "host.arch",
+              "type": "string",
+              "value": "arm64"
+            },
+            {
+              "key": "host.name",
+              "type": "string",
+              "value": "653fd7dbbc5b"
+            },
+            {
+              "key": "os.type",
+              "type": "string",
+              "value": "linux"
+            },
+            {
+              "key": "os.version",
+              "type": "string",
+              "value": "5.15.49-linuxkit-pr"
+            },
+            {
+              "key": "otel.library.name",
+              "type": "string",
+              "value": "@opentelemetry/instrumentation-http"
+            },
+            {
+              "key": "otel.library.version",
+              "type": "string",
+              "value": "0.214.0"
+            },
+            {
+              "key": "process.command",
+              "type": "string",
+              "value": "/app/checkout/dist/server.node.js"
+            },
+            {
+              "key": "process.command_args",
+              "type": "string",
+              "value": "[\"/usr/local/bin/node\",\"/app/checkout/dist/server.node.js\"]"
+            },
+            {
+              "key": "process.executable.name",
+              "type": "string",
+              "value": "node"
+            },
+            {
+              "key": "process.executable.path",
+              "type": "string",
+              "value": "/usr/local/bin/node"
+            },
+            {
+              "key": "process.owner",
+              "type": "string",
+              "value": "root"
+            },
+            {
+              "key": "process.pid",
+              "type": "int64",
+              "value": 118
+            },
+            {
+              "key": "process.runtime.description",
+              "type": "string",
+              "value": "Node.js"
+            },
+            {
+              "key": "process.runtime.name",
+              "type": "string",
+              "value": "nodejs"
+            },
+            {
+              "key": "process.runtime.version",
+              "type": "string",
+              "value": "22.21.1"
+            },
+            {
+              "key": "service.instance.id",
+              "type": "string",
+              "value": "a5430100-3b1c-4302-af9d-5028281bf00e"
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "type": "string",
+              "value": "nodejs"
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "type": "string",
+              "value": "opentelemetry"
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "type": "string",
+              "value": "2.6.1"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "count": 1,
+  "hint": "Filter by operationName or error tag to find failure spans"
+}

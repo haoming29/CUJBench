@@ -1,0 +1,6 @@
+{
+  "metrics": {
+    "note": "No Prometheus metrics \u2014 Tractor Store uses Node.js auto-instrumentation. Use get_traces for span data."
+  },
+  "hint": "Keys: checkout_calls, payment_calls, cart_calls, checkout_p99_ms"
+}
