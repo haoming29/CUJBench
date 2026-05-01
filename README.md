@@ -38,6 +38,20 @@ bash scripts/restore_scenario_bundle.sh \
 
 This extracts a `scenarios/` directory into the destination path.
 
+## Repository Layout
+
+```text
+cuj-bench-corpus/
+├── artifacts/        # Released corpus bundle and manifest
+├── docs/             # Evaluation guide and paper-facing assets
+├── harness/          # Deterministic tool server, baselines, scoring, and runners
+├── scripts/          # Bundle restore helper
+├── tests_py/         # Public evaluation-harness test suite
+├── .env.example      # Evaluation environment template
+├── batch_config.json # Batch-eval concurrency configuration
+└── pyproject.toml    # Evaluation package and tooling configuration
+```
+
 ## Run Evaluation
 
 Install the evaluation harness and configure your API key:
