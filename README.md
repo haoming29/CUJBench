@@ -1,35 +1,37 @@
-# CUJBench: Anonymous Review Corpus
+# CUJBench
 
-Anonymous review corpus release for **CUJBench: Benchmarking LLM-Agent on Cross-Modal Failure Diagnosis from Browser to Backend**.
+<div align="center">
+  <h3>Benchmarking LLM Agents on Cross-Modal Failure Diagnosis from Browser to Backend</h3>
+  <p>
+    <img src="https://img.shields.io/badge/Scenarios-87-0b7a75" alt="87 scenarios" />
+    <img src="https://img.shields.io/badge/Fixed%20Tools-12-6f42c1" alt="12 fixed tools" />
+    <img src="https://img.shields.io/badge/arXiv-2604.23455-b31b1b" alt="arXiv 2604.23455" />
+    <img src="https://img.shields.io/badge/License-Apache%202.0-2da44e" alt="Apache 2.0 license" />
+  </p>
+  <img src="assets/readme/cujbench-teaser.png" alt="CUJBench teaser showing scenario generation and evaluation harness" width="100%" />
+</div>
 
-CUJBench is a benchmark for failure diagnosis that combines browser-visible evidence with backend observability in a diagnostic setting. This repository contains the frozen review-period corpus artifact under `artifacts/`, together with its manifest and a helper script for restoring the corpus into a local workspace.
+CUJBench is a benchmark for diagnosing failed critical user journeys by connecting browser-visible symptoms with backend observability evidence. Each scenario is packaged as a deterministic multi-modal snapshot behind a fixed 12-tool interface, so every agent run sees the same screenshots, network traces, logs, traces, metrics, and operational context.
 
-## Corpus Stats
+The benchmark contains 87 labeled scenarios with layered ground truth for root-cause prediction, evidence citation, and reference-trajectory evaluation. The paper shows that six frontier models remain far from saturation on this task: overall accuracy is 19.7% with a ceiling of 52%, and the main bottleneck is cross-modal synthesis rather than evidence retrieval alone.
 
-- 87 scenarios total
-- 59 OpenTelemetry Demo scenarios
-- 28 Tractor Store scenarios
-- 5 scenario families spanning browser-visible, backend-observable, and cross-modal diagnostic regimes
+## Why CUJBench
 
-### Scenario Taxonomy
+- First benchmark in this area to combine browser-visible failure evidence with backend observability in a diagnosis task
+- Deterministic snapshot evaluation with a fixed read-only tool surface for cross-run comparability
+- Layered ground truth with root-cause labels, evidence IDs, and reference diagnostic trajectories
 
-| Family | Apps | Representative Signal | Easy | Medium | Hard | N |
-|---|---|---|---:|---:|---:|---:|
-| Baseline | Both | Healthy end-to-end CUJs with no injected failure | 2 | 0 | 0 | 2 |
-| Browser proxy faults | Both | HAR, screenshots, DOM, console, and browser-visible timing or content anomalies | 5 | 48 | 3 | 56 |
-| Backend flag faults | OTel Demo | Recent changes, traces, logs, metrics, and backend service symptoms | 0 | 4 | 0 | 4 |
-| Compound faults | OTel Demo | Cross-modal evidence linking browser symptoms with backend change or telemetry signal | 0 | 0 | 18 | 18 |
-| Frontend mutations | Tractor Store | Event-flow drift, listener failures, and browser state inconsistencies | 0 | 3 | 4 | 7 |
+The released artifact expands to `scenarios/` with the active registry, taxonomy metadata, evaluation-set metadata, and 87 scenario directories containing cached tool responses and ground-truth annotations.
 
 ## Quick Start
 
 ```bash
-git clone <repo-url>
+git clone git@github.com:haoming29/cuj-bench-corpus.git
 cd cuj-bench-corpus
 git lfs pull
 ```
 
-Restore the corpus into a local directory:
+Restore the corpus into a local workspace:
 
 ```bash
 bash scripts/restore_scenario_bundle.sh \
@@ -39,9 +41,7 @@ bash scripts/restore_scenario_bundle.sh \
 
 This extracts a `scenarios/` directory into the destination path.
 
-## Extracted Layout
-
-After extraction, the corpus is organized under `scenarios/`:
+## Restored Scenario Layout
 
 ```text
 scenarios/
@@ -59,24 +59,50 @@ scenarios/
     └── tool_cache/
 ```
 
-Each scenario directory contains the frozen evidence exposed to agents through the deterministic tool interface, together with the corresponding ground-truth annotation files used for scoring.
+Each scenario directory contains the frozen evidence exposed through the deterministic tool interface, together with the annotations used for scoring.
 
-In evaluation:
+## Scenario Taxonomy
 
-- `tool_cache/` is the main interface exposed to the agent. Tool calls are answered from these precomputed files rather than from a live system, which keeps runs deterministic and directly comparable.
-- `browser/screenshots/` backs the screenshot-viewing tool.
-- `context/alert.json` provides the initial incident prompt shown to the agent.
-- `ground_truth/` contains the reference labels and trajectory files used after the run for scoring.
+| Family | Apps | Representative signal | Easy | Medium | Hard | N |
+|---|---|---|---:|---:|---:|---:|
+| Baseline | Both | Healthy end-to-end CUJs with no injected failure | 2 | 0 | 0 | 2 |
+| Browser proxy faults | Both | HAR, screenshots, DOM, console, and browser-visible timing or content anomalies | 5 | 48 | 3 | 56 |
+| Backend flag faults | OpenTelemetry Demo | Recent changes, traces, logs, metrics, and backend service symptoms | 0 | 4 | 0 | 4 |
+| Compound faults | OpenTelemetry Demo | Cross-modal evidence linking browser symptoms with backend change or telemetry signal | 0 | 0 | 18 | 18 |
+| Frontend mutations | Tractor Store | Event-flow drift, listener failures, and browser state inconsistencies | 0 | 3 | 4 | 7 |
 
-## Scenario ID Convention
+Scenario ID conventions:
 
-- `SCEN-0xx-*` IDs correspond to **OpenTelemetry Demo**
-- `SCEN-1xx-*` IDs correspond to **Tractor Store**
+- `SCEN-0xx-*` corresponds to OpenTelemetry Demo
+- `SCEN-1xx-*` corresponds to Tractor Store
 
-For the full mapping and metadata for every scenario, see `scenarios/registry.json`.
+For the full metadata map, see `scenarios/registry.json` after restoring the bundle.
 
-## Notes
+## Benchmark Components
 
-- The main dataset artifact is the tarball in `artifacts/`.
-- Integrity and bundle metadata are recorded in the adjacent manifest JSON.
-- This repository is intentionally corpus-only for anonymous review.
+CUJBench is organized around the following components:
+
+- Scenario generation: fault injection plus CUJ execution and evidence capture
+- Snapshot packaging: release bundle construction and completeness validation
+- Tool-cache builder: deterministic cached responses for the fixed tool API
+- Evaluation harness: retrieval baseline, browser-only agent, and full-toolset agent
+
+## Citation
+
+If you use CUJBench in research, cite the paper:
+
+```bibtex
+@misc{cujbench2026,
+  title        = {CUJBench: Benchmarking LLM Agents on Cross-Modal Failure Diagnosis from Browser to Backend},
+  author       = {Haoming Meng},
+  year         = {2026},
+  eprint       = {2604.23455},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.SE},
+  url          = {https://arxiv.org/abs/2604.23455v1}
+}
+```
+
+## License
+
+Apache License 2.0. See [LICENSE](LICENSE) for details.
