@@ -41,14 +41,13 @@ restore a non-default archive, pass `--bundle /path/to/archive.tar.gz`.
 
 ```text
 cuj-bench-corpus/
-├── artifacts/        # Released corpus bundle and manifest
-├── docs/             # Evaluation guide and paper-facing assets
-├── harness/          # Deterministic tool server, baselines, scoring, and runners
+├── artifacts/        # Corpus bundle and manifest
+├── docs/             # Documentation and evaluation guide
+├── harness/          # Source code of the evaluation harness
 ├── scripts/          # Shell helper for bundle restore compatibility
-├── tests/            # Public evaluation-harness test suite
-├── .env.example      # Evaluation environment template
-├── batch_config.json # Batch-eval concurrency configuration
-└── pyproject.toml    # Evaluation package and tooling configuration
+├── tests/            # Python test suite for the harness
+├── .env.example      # Environment variable template
+└── batch_config.json # Batch-eval configuration
 ```
 
 ## Run Evaluation
