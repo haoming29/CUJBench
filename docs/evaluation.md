@@ -106,10 +106,6 @@ uv run cujbench batch
 
 Concurrency is controlled by `batch_config.json`.
 
-The direct module forms `python -m harness.run_eval` and
-`python -m harness.run_batch` also work, but the installed `cujbench` entry
-point is the intended UX.
-
 ## Output Layout
 
 Each run writes:
