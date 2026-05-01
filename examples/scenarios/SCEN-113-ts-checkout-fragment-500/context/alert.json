@@ -1,0 +1,9 @@
+{
+  "alert_id": "cujbench-SCEN-113-ts-checkout-fragment-500",
+  "triggered_at": "2026-04-18T21:05:24.743713+00:00",
+  "severity": "high",
+  "title": "CUJ failure detected: ts-checkout",
+  "description": "Playwright CUJ test failed \u2014 expected success criteria not met within timeout",
+  "affected_cuj": "ts-checkout",
+  "scenario_id": "SCEN-113-ts-checkout-fragment-500"
+}

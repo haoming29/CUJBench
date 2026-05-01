@@ -1,0 +1,14 @@
+{
+  "generated_at": "2026-04-13T05:02:33.443955+00:00",
+  "note": "Deployment and configuration change history for this time window",
+  "recent_deployments": [
+    {
+      "artifact_id": "change:cartservice:0001",
+      "service": "cartservice",
+      "type": "config_change",
+      "summary": "Cart service session management and persistence configuration updated",
+      "team": "checkout",
+      "time_ago_minutes": 18
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "entries": {
+    "log:unknown:0000": {
+      "timestamp": "2026-04-18T21:04:39.468108220Z",
+      "message": "[explore] GET / {}"
+    },
+    "log:unknown:0001": {
+      "timestamp": "2026-04-18T21:04:39.475120303Z",
+      "message": "[explore] GET /explore/api/home {}"
+    },
+    "log:unknown:0002": {
+      "timestamp": "2026-04-18T21:04:39.487377261Z",
+      "message": "[explore] GET /explore/esi/header {}"
+    },
+    "log:unknown:0003": {
+      "timestamp": "2026-04-18T21:04:39.489039761Z",
+      "message": "[explore] GET /explore/esi/recommendations { skus: 'CL-06-MT,AU-02-OG' }"
+    },
+    "log:unknown:0004": {
+      "timestamp": "2026-04-18T21:04:39.490501136Z",
+      "message": "[explore] GET /explore/esi/footer {}"
+    },
+    "log:unknown:0005": {
+      "timestamp": "2026-04-18T21:04:39.491514386Z",
+      "message": "[explore] GET /explore/api/recommendations { skus: 'CL-06-MT,AU-02-OG' }"
+    },
+    "log:unknown:0006": {
+      "timestamp": "2026-04-18T21:04:39.505367345Z",
+      "message": "[checkout] GET /checkout/esi/minicart {}"
+    },
+    "log:unknown:0007": {
+      "timestamp": "2026-04-18T21:04:39.510034761Z",
+      "message": "[checkout] GET /checkout/api/minicart {}"
+    },
+    "log:unknown:0008": {
+      "timestamp": "2026-04-18T21:04:40.495230595Z",
+      "message": "[decide] GET /product/CL-10 { sku: 'CL-10-SD' }"
+    },
+    "log:unknown:0009": {
+      "timestamp": "2026-04-18T21:04:40.507459304Z",
+      "message": "[decide] GET /decide/api/product { id: 'CL-10', sku: 'CL-10-SD' }"
+    },
+    "log:unknown:0010": {
+      "timestamp": "2026-04-18T21:04:40.517225804Z",
+      "message": "[explore] GET /explore/esi/header {}"
+    },
+    "log:unknown:0011": {
+      "timestamp": "2026-04-18T21:04:40.519225095Z",
+      "message": "[checkout] GET /checkout/esi/addtocart { sku: 'CL-10-SD' }"
+    },
+    "log:unknown:0012": {
+      "timestamp": "2026-04-18T21:04:40.519705970Z",
+      "message": "[explore] GET /explore/esi/recommendations { skus: 'CL-10-SD' }"
+    },
+    "log:unknown:0013": {
+      "timestamp": "2026-04-18T21:04:40.524211220Z",
+      "message": "[explore] GET /explore/esi/footer {}"
+    },
+    "log:unknown:0014": {
+      "timestamp": "2026-04-18T21:04:40.527291429Z",
+      "message": "[checkout] GET /checkout/api/addtocart { sku: 'CL-10-SD' }"
+    },
+    "log:unknown:0015": {
+      "timestamp": "2026-04-18T21:04:40.527649345Z",
+      "message": "[explore] GET /explore/api/recommendations { skus: 'CL-10-SD' }"
+    },
+    "log:unknown:0016": {
+      "timestamp": "2026-04-18T21:04:40.538730804Z",
+      "message": "[checkout] GET /checkout/esi/minicart {}"
+    },
+    "log:unknown:0017": {
+      "timestamp": "2026-04-18T21:04:40.539318220Z",
+      "message": "[checkout] GET /checkout/api/minicart {}"
+    },
+    "log:unknown:0018": {
+      "timestamp": "2026-04-18T21:04:42.119873513Z",
+      "message": "[checkout] GET /checkout/cart {}"
+    },
+    "log:unknown:0019": {
+      "timestamp": "2026-04-18T21:04:42.123407554Z",
+      "message": "[checkout] GET /checkout/api/cart {}"
+    },
+    "log:unknown:0020": {
+      "timestamp": "2026-04-18T21:04:42.129468763Z",
+      "message": "[explore] GET /explore/esi/header {}"
+    },
+    "log:unknown:0021": {
+      "timestamp": "2026-04-18T21:04:42.130536554Z",
+      "message": "[explore] GET /explore/esi/recommendations { skus: '' }"
+    },
+    "log:unknown:0022": {
+      "timestamp": "2026-04-18T21:04:42.133756346Z",
+      "message": "[explore] GET /explore/esi/footer {}"
+    },
+    "log:unknown:0023": {
+      "timestamp": "2026-04-18T21:04:42.134460846Z",
+      "message": "[explore] GET /explore/api/recommendations { skus: '' }"
+    },
+    "log:unknown:0024": {
+      "timestamp": "2026-04-18T21:04:42.138271263Z",
+      "message": "[checkout] GET /checkout/esi/minicart {}"
+    },
+    "log:unknown:0025": {
+      "timestamp": "2026-04-18T21:04:42.139165638Z",
+      "message": "[checkout] GET /checkout/api/minicart {}"
+    },
+    "log:unknown:0026": {
+      "timestamp": "2026-04-18T21:05:05.297173884Z",
+      "message": "[explore] GET / {}"
+    },
+    "log:unknown:0027": {
+      "timestamp": "2026-04-18T21:05:05.300525926Z",
+      "message": "[explore] GET /explore/api/home {}"
+    },
+    "log:unknown:0028": {
+      "timestamp": "2026-04-18T21:05:05.318497426Z",
+      "message": "[explore] GET /explore/esi/header {}"
+    },
+    "log:unknown:0029": {
+      "timestamp": "2026-04-18T21:05:05.321021301Z",
+      "message": "[explore] GET /explore/esi/recommendations { skus: 'CL-06-MT,AU-02-OG' }"
+    },
+    "log:unknown:0030": {
+      "timestamp": "2026-04-18T21:05:05.322862759Z",
+      "message": "[explore] GET /explore/esi/footer {}"
+    },
+    "log:unknown:0031": {
+      "timestamp": "2026-04-18T21:05:05.324047259Z",
+      "message": "[explore] GET /explore/api/recommendations { skus: 'CL-06-MT,AU-02-OG' }"
+    },
+    "log:unknown:0032": {
+      "timestamp": "2026-04-18T21:05:05.350159426Z",
+      "message": "[checkout] GET /checkout/esi/minicart {}"
+    },
+    "log:unknown:0033": {
+      "timestamp": "2026-04-18T21:05:05.360252676Z",
+      "message": "[checkout] GET /checkout/api/minicart {}"
+    },
+    "log:unknown:0034": {
+      "timestamp": "2026-04-18T21:05:06.259744385Z",
+      "message": "[decide] GET /product/CL-10 { sku: 'CL-10-SD' }"
+    },
+    "log:unknown:0035": {
+      "timestamp": "2026-04-18T21:05:06.271388135Z",
+      "message": "[decide] GET /decide/api/product { id: 'CL-10', sku: 'CL-10-SD' }"
+    },
+    "log:unknown:0036": {
+      "timestamp": "2026-04-18T21:05:06.278485927Z",
+      "message": "[explore] GET /explore/esi/header {}"
+    },
+    "log:unknown:0037": {
+      "timestamp": "2026-04-18T21:05:06.279794218Z",
+      "message": "[checkout] GET /checkout/esi/addtocart { sku: 'CL-10-SD' }"
+    },
+    "log:unknown:0038": {
+      "timestamp": "2026-04-18T21:05:06.280410302Z",
+      "message": "[explore] GET /explore/esi/recommendations { skus: 'CL-10-SD' }"
+    },
+    "log:unknown:0039": {
+      "timestamp": "2026-04-18T21:05:06.281510093Z",
+      "message": "[explore] GET /explore/esi/footer {}"
+    },
+    "log:unknown:0040": {
+      "timestamp": "2026-04-18T21:05:06.282304468Z",
+      "message": "[checkout] GET /checkout/api/addtocart { sku: 'CL-10-SD' }"
+    },
+    "log:unknown:0041": {
+      "timestamp": "2026-04-18T21:05:06.284383927Z",
+      "message": "[explore] GET /explore/api/recommendations { skus: 'CL-10-SD' }"
+    },
+    "log:unknown:0042": {
+      "timestamp": "2026-04-18T21:05:06.291841802Z",
+      "message": "[checkout] GET /checkout/esi/minicart {}"
+    },
+    "log:unknown:0043": {
+      "timestamp": "2026-04-18T21:05:06.293097260Z",
+      "message": "[checkout] GET /checkout/api/minicart {}"
+    },
+    "log:unknown:0044": {
+      "timestamp": "2026-04-18T21:05:07.852128302Z",
+      "message": "[checkout] GET /checkout/cart {}"
+    },
+    "log:unknown:0045": {
+      "timestamp": "2026-04-18T21:05:07.855791511Z",
+      "message": "[checkout] GET /checkout/api/cart {}"
+    },
+    "log:unknown:0046": {
+      "timestamp": "2026-04-18T21:05:07.858857386Z",
+      "message": "[explore] GET /explore/esi/header {}"
+    },
+    "log:unknown:0047": {
+      "timestamp": "2026-04-18T21:05:07.859895844Z",
+      "message": "[explore] GET /explore/esi/recommendations { skus: '' }"
+    },
+    "log:unknown:0048": {
+      "timestamp": "2026-04-18T21:05:07.860664344Z",
+      "message": "[explore] GET /explore/esi/footer {}"
+    },
+    "log:unknown:0049": {
+      "timestamp": "2026-04-18T21:05:07.861481177Z",
+      "message": "[explore] GET /explore/api/recommendations { skus: '' }"
+    },
+    "log:unknown:0050": {
+      "timestamp": "2026-04-18T21:05:07.864150552Z",
+      "message": "[checkout] GET /checkout/esi/minicart {}"
+    },
+    "log:unknown:0051": {
+      "timestamp": "2026-04-18T21:05:07.864819052Z",
+      "message": "[checkout] GET /checkout/api/minicart {}"
+    }
+  },
+  "count": 52,
+  "hint": "Filter by service name or keyword to find relevant log lines"
+}

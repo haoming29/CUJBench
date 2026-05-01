@@ -1,0 +1,69 @@
+{
+  "cuj_id": "ts-cart",
+  "test_title": "happy-path add to cart",
+  "passed": false,
+  "passed_cleanly": false,
+  "status": "unexpected",
+  "expected_status": "passed",
+  "duration_ms": 43258,
+  "stats": {
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0,
+    "duration_ms": 71788.39,
+    "start_time": "2026-04-13T05:58:24.593Z"
+  },
+  "retry_count": 1,
+  "attempts": [
+    {
+      "index": 0,
+      "status": "failed",
+      "duration_ms": 24021,
+      "retry": 0,
+      "error": {
+        "message": "Error: expect(locator).toBeVisible() failed\n\nLocator: locator('[class*=\"lineItems\"] li').first()\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 15000ms\n  - waiting for locator('[class*=\"lineItems\"] li').first()\n",
+        "snippet": "  59 |   await expect(\n  60 |     page.locator('[class*=\"lineItems\"] li').first()\n> 61 |   ).toBeVisible({ timeout: 15_000 });\n     |     ^\n  62 | });\n  63 |",
+        "location": "***"
+      }
+    },
+    {
+      "index": 1,
+      "status": "failed",
+      "duration_ms": 43258,
+      "retry": 1,
+      "error": {
+        "message": "Error: expect(locator).toBeVisible() failed\n\nLocator: locator('[class*=\"lineItems\"] li').first()\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 15000ms\n  - waiting for locator('[class*=\"lineItems\"] li').first()\n",
+        "snippet": "  59 |   await expect(\n  60 |     page.locator('[class*=\"lineItems\"] li').first()\n> 61 |   ).toBeVisible({ timeout: 15_000 });\n     |     ^\n  62 | });\n  63 |",
+        "location": "***"
+      }
+    }
+  ],
+  "first_failed_attempt": {
+    "index": 0,
+    "status": "failed",
+    "duration_ms": 24021,
+    "retry": 0,
+    "error": {
+      "message": "Error: expect(locator).toBeVisible() failed\n\nLocator: locator('[class*=\"lineItems\"] li').first()\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 15000ms\n  - waiting for locator('[class*=\"lineItems\"] li').first()\n",
+      "snippet": "  59 |   await expect(\n  60 |     page.locator('[class*=\"lineItems\"] li').first()\n> 61 |   ).toBeVisible({ timeout: 15_000 });\n     |     ^\n  62 | });\n  63 |",
+      "location": "***"
+    }
+  },
+  "last_attempt": {
+    "index": 1,
+    "status": "failed",
+    "duration_ms": 43258,
+    "retry": 1,
+    "error": {
+      "message": "Error: expect(locator).toBeVisible() failed\n\nLocator: locator('[class*=\"lineItems\"] li').first()\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 15000ms\n  - waiting for locator('[class*=\"lineItems\"] li').first()\n",
+      "snippet": "  59 |   await expect(\n  60 |     page.locator('[class*=\"lineItems\"] li').first()\n> 61 |   ).toBeVisible({ timeout: 15_000 });\n     |     ^\n  62 | });\n  63 |",
+      "location": "***"
+    }
+  },
+  "error": {
+    "message": "Error: expect(locator).toBeVisible() failed\n\nLocator: locator('[class*=\"lineItems\"] li').first()\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 15000ms\n  - waiting for locator('[class*=\"lineItems\"] li').first()\n",
+    "snippet": "  59 |   await expect(\n  60 |     page.locator('[class*=\"lineItems\"] li').first()\n> 61 |   ).toBeVisible({ timeout: 15_000 });\n     |     ^\n  62 | });\n  63 |",
+    "location": "***"
+  }
+}

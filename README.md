@@ -39,6 +39,11 @@ bash scripts/restore_scenario_bundle.sh \
 
 This extracts a `scenarios/` directory into the destination path.
 
+## Browse Example Scenarios
+
+If you want to inspect a few representative released scenarios without
+restoring the full bundle, see [examples/](examples).
+
 ## Extracted Layout
 
 After extraction, the corpus is organized under `scenarios/`:

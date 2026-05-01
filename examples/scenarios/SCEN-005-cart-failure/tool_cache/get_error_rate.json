@@ -1,0 +1,327 @@
+{
+  "metrics": {
+    "checkout_calls": [
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/checkout",
+          "service_name": "checkout",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_SERVER",
+          "span_name": "oteldemo.CheckoutService/PlaceOrder",
+          "status_code": "STATUS_CODE_ERROR"
+        },
+        "value": [
+          1776056548.885,
+          "26"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/checkout",
+          "service_name": "checkout",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_SERVER",
+          "span_name": "oteldemo.CheckoutService/PlaceOrder",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056548.885,
+          "734"
+        ]
+      }
+    ],
+    "payment_calls": [
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/payment",
+          "service_name": "payment",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_CLIENT",
+          "span_name": "dns.lookup",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056548.94,
+          "2"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/payment",
+          "service_name": "payment",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_CLIENT",
+          "span_name": "grpc.flagd.evaluation.v1.Service/ResolveFloat",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056548.94,
+          "8"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/payment",
+          "service_name": "payment",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_INTERNAL",
+          "span_name": "charge",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056548.94,
+          "737"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/payment",
+          "service_name": "payment",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_INTERNAL",
+          "span_name": "tcp.connect",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056548.94,
+          "1"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/payment",
+          "service_name": "payment",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_SERVER",
+          "span_name": "grpc.oteldemo.PaymentService/Charge",
+          "status_code": "STATUS_CODE_ERROR"
+        },
+        "value": [
+          1776056548.94,
+          "9"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/payment",
+          "service_name": "payment",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_SERVER",
+          "span_name": "grpc.oteldemo.PaymentService/Charge",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056548.94,
+          "728"
+        ]
+      }
+    ],
+    "cart_calls": [
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "instance": "bf2f893f-e4af-4e80-a4f6-b05f0f93840e",
+          "job": "opentelemetry-demo/cart",
+          "service_instance_id": "bf2f893f-e4af-4e80-a4f6-b05f0f93840e",
+          "service_name": "cart",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_CLIENT",
+          "span_name": "EXPIRE",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056549.111,
+          "2852"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "instance": "bf2f893f-e4af-4e80-a4f6-b05f0f93840e",
+          "job": "opentelemetry-demo/cart",
+          "service_instance_id": "bf2f893f-e4af-4e80-a4f6-b05f0f93840e",
+          "service_name": "cart",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_CLIENT",
+          "span_name": "HGET",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056549.111,
+          "6641"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "instance": "bf2f893f-e4af-4e80-a4f6-b05f0f93840e",
+          "job": "opentelemetry-demo/cart",
+          "service_instance_id": "bf2f893f-e4af-4e80-a4f6-b05f0f93840e",
+          "service_name": "cart",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_CLIENT",
+          "span_name": "HMSET",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056549.111,
+          "2852"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "instance": "bf2f893f-e4af-4e80-a4f6-b05f0f93840e",
+          "job": "opentelemetry-demo/cart",
+          "service_instance_id": "bf2f893f-e4af-4e80-a4f6-b05f0f93840e",
+          "service_name": "cart",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_CLIENT",
+          "span_name": "POST",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056549.111,
+          "1785"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "instance": "bf2f893f-e4af-4e80-a4f6-b05f0f93840e",
+          "job": "opentelemetry-demo/cart",
+          "service_instance_id": "bf2f893f-e4af-4e80-a4f6-b05f0f93840e",
+          "service_name": "cart",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_CLIENT",
+          "span_name": "flagd.evaluation.v1.Service/ResolveBoolean",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056549.111,
+          "1785"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "instance": "bf2f893f-e4af-4e80-a4f6-b05f0f93840e",
+          "job": "opentelemetry-demo/cart",
+          "service_instance_id": "bf2f893f-e4af-4e80-a4f6-b05f0f93840e",
+          "service_name": "cart",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_SERVER",
+          "span_name": "POST /oteldemo.CartService/AddItem",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056549.111,
+          "2123"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "instance": "bf2f893f-e4af-4e80-a4f6-b05f0f93840e",
+          "job": "opentelemetry-demo/cart",
+          "service_instance_id": "bf2f893f-e4af-4e80-a4f6-b05f0f93840e",
+          "service_name": "cart",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_SERVER",
+          "span_name": "POST /oteldemo.CartService/EmptyCart",
+          "status_code": "STATUS_CODE_ERROR"
+        },
+        "value": [
+          1776056549.111,
+          "8"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "instance": "bf2f893f-e4af-4e80-a4f6-b05f0f93840e",
+          "job": "opentelemetry-demo/cart",
+          "service_instance_id": "bf2f893f-e4af-4e80-a4f6-b05f0f93840e",
+          "service_name": "cart",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_SERVER",
+          "span_name": "POST /oteldemo.CartService/EmptyCart",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056549.111,
+          "721"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "instance": "bf2f893f-e4af-4e80-a4f6-b05f0f93840e",
+          "job": "opentelemetry-demo/cart",
+          "service_instance_id": "bf2f893f-e4af-4e80-a4f6-b05f0f93840e",
+          "service_name": "cart",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_SERVER",
+          "span_name": "POST /oteldemo.CartService/GetCart",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056549.111,
+          "4509"
+        ]
+      }
+    ],
+    "checkout_p99_ms": [
+      {
+        "metric": {},
+        "value": [
+          1776056549.237,
+          "1392"
+        ]
+      }
+    ]
+  },
+  "hint": "Keys: checkout_calls, payment_calls, cart_calls, checkout_p99_ms"
+}

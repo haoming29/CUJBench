@@ -1,0 +1,1113 @@
+{
+  "metrics": {
+    "productcatalog_calls": [],
+    "frontend_calls": [
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_CLIENT",
+          "span_name": "POST",
+          "status_code": "STATUS_CODE_ERROR"
+        },
+        "value": [
+          1776056578.883,
+          "1"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_CLIENT",
+          "span_name": "POST",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056578.883,
+          "91"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_CLIENT",
+          "span_name": "dns.lookup",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056578.883,
+          "100"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_CLIENT",
+          "span_name": "grpc.oteldemo.AdService/GetAds",
+          "status_code": "STATUS_CODE_ERROR"
+        },
+        "value": [
+          1776056578.883,
+          "1"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_CLIENT",
+          "span_name": "grpc.oteldemo.AdService/GetAds",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056578.883,
+          "1307"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_CLIENT",
+          "span_name": "grpc.oteldemo.CartService/AddItem",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056578.883,
+          "2125"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_CLIENT",
+          "span_name": "grpc.oteldemo.CartService/EmptyCart",
+          "status_code": "STATUS_CODE_ERROR"
+        },
+        "value": [
+          1776056578.883,
+          "0"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_CLIENT",
+          "span_name": "grpc.oteldemo.CartService/GetCart",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056578.883,
+          "3765"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_CLIENT",
+          "span_name": "grpc.oteldemo.CheckoutService/PlaceOrder",
+          "status_code": "STATUS_CODE_ERROR"
+        },
+        "value": [
+          1776056578.883,
+          "27"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_CLIENT",
+          "span_name": "grpc.oteldemo.CheckoutService/PlaceOrder",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056578.883,
+          "726"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_CLIENT",
+          "span_name": "grpc.oteldemo.CurrencyService/Convert",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056578.883,
+          "277"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_CLIENT",
+          "span_name": "grpc.oteldemo.CurrencyService/GetSupportedCurrencies",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056578.883,
+          "241"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_CLIENT",
+          "span_name": "grpc.oteldemo.ProductCatalogService/GetProduct",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056578.883,
+          "13326"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_CLIENT",
+          "span_name": "grpc.oteldemo.ProductCatalogService/ListProducts",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056578.883,
+          "435"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_CLIENT",
+          "span_name": "grpc.oteldemo.ProductReviewService/AskProductAIAssistant",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056578.883,
+          "400"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_CLIENT",
+          "span_name": "grpc.oteldemo.ProductReviewService/GetAverageProductReviewScore",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056578.883,
+          "162"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_CLIENT",
+          "span_name": "grpc.oteldemo.ProductReviewService/GetProductReviews",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056578.883,
+          "810"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_CLIENT",
+          "span_name": "grpc.oteldemo.RecommendationService/ListRecommendations",
+          "status_code": "STATUS_CODE_ERROR"
+        },
+        "value": [
+          1776056578.883,
+          "8"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_CLIENT",
+          "span_name": "grpc.oteldemo.RecommendationService/ListRecommendations",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056578.883,
+          "1583"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_INTERNAL",
+          "span_name": "executing api route (pages) /api/cart",
+          "status_code": "STATUS_CODE_ERROR"
+        },
+        "value": [
+          1776056578.883,
+          "0"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_INTERNAL",
+          "span_name": "executing api route (pages) /api/cart",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056578.883,
+          "3773"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_INTERNAL",
+          "span_name": "executing api route (pages) /api/checkout",
+          "status_code": "STATUS_CODE_ERROR"
+        },
+        "value": [
+          1776056578.883,
+          "27"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_INTERNAL",
+          "span_name": "executing api route (pages) /api/checkout",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056578.883,
+          "732"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_INTERNAL",
+          "span_name": "executing api route (pages) /api/currency",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056578.883,
+          "241"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_INTERNAL",
+          "span_name": "executing api route (pages) /api/data",
+          "status_code": "STATUS_CODE_ERROR"
+        },
+        "value": [
+          1776056578.883,
+          "1"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_INTERNAL",
+          "span_name": "executing api route (pages) /api/data",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056578.883,
+          "1307"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_INTERNAL",
+          "span_name": "executing api route (pages) /api/product-ask-ai-assistant/[productId]/index",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056578.883,
+          "400"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_INTERNAL",
+          "span_name": "executing api route (pages) /api/product-reviews-avg-score/[productId]/index",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056578.883,
+          "162"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_INTERNAL",
+          "span_name": "executing api route (pages) /api/product-reviews/[productId]/index",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056578.883,
+          "810"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_INTERNAL",
+          "span_name": "executing api route (pages) /api/products/[productId]/index",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056578.883,
+          "5632"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_INTERNAL",
+          "span_name": "executing api route (pages) /api/products/index",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056578.883,
+          "435"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_INTERNAL",
+          "span_name": "executing api route (pages) /api/recommendations",
+          "status_code": "STATUS_CODE_ERROR"
+        },
+        "value": [
+          1776056578.883,
+          "8"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_INTERNAL",
+          "span_name": "executing api route (pages) /api/recommendations",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056578.883,
+          "1583"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_INTERNAL",
+          "span_name": "executing api route (pages) /api/shipping",
+          "status_code": "STATUS_CODE_ERROR"
+        },
+        "value": [
+          1776056578.883,
+          "1"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_INTERNAL",
+          "span_name": "executing api route (pages) /api/shipping",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056578.883,
+          "91"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_INTERNAL",
+          "span_name": "render route (pages) /",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056578.883,
+          "1057"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_INTERNAL",
+          "span_name": "render route (pages) /cart",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056578.883,
+          "17"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_INTERNAL",
+          "span_name": "render route (pages) /product/[productId]",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056578.883,
+          "41"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_INTERNAL",
+          "span_name": "resolve page components",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056578.883,
+          "1115"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_INTERNAL",
+          "span_name": "tcp.connect",
+          "status_code": "STATUS_CODE_ERROR"
+        },
+        "value": [
+          1776056578.883,
+          "3"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_INTERNAL",
+          "span_name": "tcp.connect",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056578.883,
+          "98"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_SERVER",
+          "span_name": "DELETE",
+          "status_code": "STATUS_CODE_ERROR"
+        },
+        "value": [
+          1776056578.883,
+          "0"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_SERVER",
+          "span_name": "DELETE /api/cart",
+          "status_code": "STATUS_CODE_ERROR"
+        },
+        "value": [
+          1776056578.883,
+          "0"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_SERVER",
+          "span_name": "GET",
+          "status_code": "STATUS_CODE_ERROR"
+        },
+        "value": [
+          1776056578.883,
+          "10"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_SERVER",
+          "span_name": "GET",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056578.883,
+          "20636"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_SERVER",
+          "span_name": "GET /",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056578.883,
+          "1057"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_SERVER",
+          "span_name": "GET /api/cart",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056578.883,
+          "1640"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_SERVER",
+          "span_name": "GET /api/currency",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056578.883,
+          "241"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_SERVER",
+          "span_name": "GET /api/data",
+          "status_code": "STATUS_CODE_ERROR"
+        },
+        "value": [
+          1776056578.883,
+          "1"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_SERVER",
+          "span_name": "GET /api/data",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056578.883,
+          "1307"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_SERVER",
+          "span_name": "GET /api/product-reviews-avg-score/[productId]/index",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056578.883,
+          "162"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_SERVER",
+          "span_name": "GET /api/product-reviews/[productId]/index",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056578.883,
+          "810"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_SERVER",
+          "span_name": "GET /api/products/{productId}",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056578.883,
+          "6067"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_SERVER",
+          "span_name": "GET /api/recommendations",
+          "status_code": "STATUS_CODE_ERROR"
+        },
+        "value": [
+          1776056578.883,
+          "8"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_SERVER",
+          "span_name": "GET /api/recommendations",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056578.883,
+          "1583"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_SERVER",
+          "span_name": "GET /api/shipping",
+          "status_code": "STATUS_CODE_ERROR"
+        },
+        "value": [
+          1776056578.883,
+          "1"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_SERVER",
+          "span_name": "GET /api/shipping",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056578.883,
+          "91"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_SERVER",
+          "span_name": "GET /cart",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056578.883,
+          "17"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_SERVER",
+          "span_name": "GET /product/[productId]",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056578.883,
+          "41"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_SERVER",
+          "span_name": "POST",
+          "status_code": "STATUS_CODE_ERROR"
+        },
+        "value": [
+          1776056578.883,
+          "27"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_SERVER",
+          "span_name": "POST",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056578.883,
+          "3265"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_SERVER",
+          "span_name": "POST /api/cart",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056578.883,
+          "2133"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_SERVER",
+          "span_name": "POST /api/checkout",
+          "status_code": "STATUS_CODE_ERROR"
+        },
+        "value": [
+          1776056578.883,
+          "27"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_SERVER",
+          "span_name": "POST /api/checkout",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056578.883,
+          "732"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "traces_span_metrics_calls_total",
+          "host_name": "docker-desktop",
+          "job": "opentelemetry-demo/frontend",
+          "service_name": "frontend",
+          "service_namespace": "opentelemetry-demo",
+          "service_version": "2.2.0",
+          "span_kind": "SPAN_KIND_SERVER",
+          "span_name": "POST /api/product-ask-ai-assistant/[productId]/index",
+          "status_code": "STATUS_CODE_UNSET"
+        },
+        "value": [
+          1776056578.883,
+          "400"
+        ]
+      }
+    ]
+  },
+  "hint": "Keys: checkout_calls, payment_calls, cart_calls, checkout_p99_ms"
+}

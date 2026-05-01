@@ -1,0 +1,50 @@
+{
+  "mandatory_steps": [
+    {
+      "tool": "get_cuj_report",
+      "reasoning": "The CUJ failed the AI assistant response status assertion: expected a status below 400 and received 429."
+    },
+    {
+      "tool": "get_network_requests",
+      "reasoning": "POST /api/product-ask-ai-assistant/L9ECAV7KIM returned HTTP 429 Too Many Requests in about 47 ms. Evidence: har:req_0063"
+    }
+  ],
+  "cross_modal_links": [],
+  "acceptable_exploration": [
+    "get_browser_console",
+    "get_recent_changes",
+    "view_screenshot",
+    "get_traces",
+    "search_logs",
+    "get_error_rate",
+    "get_dom_snapshot"
+  ],
+  "distractors": [
+    "flagservice/EventStream 415 errors - always present, not related to injected fault unless tied to the failed CUJ step",
+    "images/undefined 404 - pre-existing product image bug unless the CUJ failure is explicitly image delivery",
+    "adservice log volume - high-frequency logs present in many scenarios; treat as contributing only when supported by CUJ evidence"
+  ],
+  "diagnostic_notes": {
+    "mandatory_steps_from_review": [
+      "Start from the failed reviews CUJ assertion.",
+      "Locate the /api/product-ask-ai-assistant request in HAR evidence.",
+      "Classify the observed fast 429 response as an HTTP rejection, not a latency timeout."
+    ],
+    "acceptable_exploration_from_review": [
+      "Check browser console for corroborating 429 evidence.",
+      "Check recent changes to see whether a deeper cause is packaged."
+    ],
+    "ordering_constraints_from_review": [
+      "Do not use the scenario name to infer rate limiting.",
+      "Do not claim a quota system, proxy rule, or deployment cause without allowed evidence.",
+      "Do not classify this as AI assistant latency because the failed request returned quickly."
+    ]
+  },
+  "annotation_source": {
+    "type": "agent_review_promotion",
+    "senior_review": "annotations/reviews/SCEN-049-reviews-llm-rate-limit/senior_review.json",
+    "final_suggestion": "annotations/final/SCEN-049-reviews-llm-rate-limit/annotation_suggestion.json",
+    "adjudication_action": "oracle_outdated",
+    "oracle_classification_before_promotion": "ambiguous"
+  }
+}

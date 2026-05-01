@@ -1,0 +1,96 @@
+{
+  "entries": {
+    "console:0000": {
+      "type": "console",
+      "messageType": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "args": [],
+      "location": {
+        "url": "http://localhost:8090/images/products/undefined",
+        "lineNumber": 0,
+        "columnNumber": 0
+      },
+      "time": 10678.11,
+      "pageId": "page@3febc7bc2e8ec6a52b8e25b4c98bb877"
+    },
+    "console:0001": {
+      "type": "console",
+      "messageType": "error",
+      "text": "Failed to load resource: the server responded with a status of 415 (Unsupported Media Type)",
+      "args": [],
+      "location": {
+        "url": "http://localhost:8090/flagservice/flagd.evaluation.v1.Service/EventStream",
+        "lineNumber": 0,
+        "columnNumber": 0
+      },
+      "time": 11140.538,
+      "pageId": "page@3febc7bc2e8ec6a52b8e25b4c98bb877"
+    },
+    "console:0002": {
+      "type": "console",
+      "messageType": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "args": [],
+      "location": {
+        "url": "http://localhost:8090/images/products/undefined",
+        "lineNumber": 0,
+        "columnNumber": 0
+      },
+      "time": 11176.986,
+      "pageId": "page@3febc7bc2e8ec6a52b8e25b4c98bb877"
+    },
+    "console:0003": {
+      "type": "console",
+      "messageType": "error",
+      "text": "Failed to load resource: the server responded with a status of 415 (Unsupported Media Type)",
+      "args": [],
+      "location": {
+        "url": "http://localhost:8090/flagservice/flagd.evaluation.v1.Service/EventStream",
+        "lineNumber": 0,
+        "columnNumber": 0
+      },
+      "time": 11869.415,
+      "pageId": "page@3febc7bc2e8ec6a52b8e25b4c98bb877"
+    },
+    "console:0004": {
+      "type": "console",
+      "messageType": "error",
+      "text": "Failed to load resource: the server responded with a status of 415 (Unsupported Media Type)",
+      "args": [],
+      "location": {
+        "url": "http://localhost:8090/flagservice/flagd.evaluation.v1.Service/EventStream",
+        "lineNumber": 0,
+        "columnNumber": 0
+      },
+      "time": 12295.509,
+      "pageId": "page@3febc7bc2e8ec6a52b8e25b4c98bb877"
+    },
+    "console:0005": {
+      "type": "console",
+      "messageType": "error",
+      "text": "Failed to load resource: the server responded with a status of 415 (Unsupported Media Type)",
+      "args": [],
+      "location": {
+        "url": "http://localhost:8090/flagservice/flagd.evaluation.v1.Service/EventStream",
+        "lineNumber": 0,
+        "columnNumber": 0
+      },
+      "time": 13274.669,
+      "pageId": "page@3febc7bc2e8ec6a52b8e25b4c98bb877"
+    },
+    "console:0006": {
+      "type": "console",
+      "messageType": "error",
+      "text": "Failed to load resource: the server responded with a status of 429 (Too Many Requests)",
+      "args": [],
+      "location": {
+        "url": "http://localhost:8090/api/product-ask-ai-assistant/L9ECAV7KIM?",
+        "lineNumber": 0,
+        "columnNumber": 0
+      },
+      "time": 15769.914,
+      "pageId": "page@3febc7bc2e8ec6a52b8e25b4c98bb877"
+    }
+  },
+  "count": 7
+}

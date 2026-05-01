@@ -1,0 +1,25 @@
+{
+  "snapshot": {
+    "callId": "call@37",
+    "snapshotName": "after@call@37",
+    "pageId": "page@3febc7bc2e8ec6a52b8e25b4c98bb877",
+    "frameId": "frame@7422c32244286125477aaf22c9e0d547",
+    "frameUrl": "http://localhost:8090/product/L9ECAV7KIM",
+    "doctype": "html",
+    "html": [
+      [
+        1,
+        14
+      ]
+    ],
+    "viewport": {
+      "width": 1280,
+      "height": 720
+    },
+    "timestamp": 15786.243,
+    "wallTime": 1776056572930,
+    "collectionTime": 0.3999999985098839,
+    "resourceOverrides": [],
+    "isMainFrame": true
+  }
+}

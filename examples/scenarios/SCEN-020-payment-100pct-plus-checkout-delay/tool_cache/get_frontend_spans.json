@@ -1,0 +1,4 @@
+{
+  "traces": {},
+  "note": "No browser span data captured (requires INJECT_OTEL_BROWSER=true in fault proxy)"
+}

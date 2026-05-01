@@ -1,0 +1,14 @@
+{
+  "steps": {
+    "1": "browser/screenshots/step_001-product.png",
+    "2": "browser/screenshots/step_001.png",
+    "3": "browser/screenshots/step_002-reviews.png",
+    "4": "browser/screenshots/step_003-ai-prompt-1.png",
+    "5": "browser/screenshots/step_003-ai-prompt-2.png",
+    "6": "browser/screenshots/step_003-ai-prompt-3.png",
+    "7": "browser/screenshots/step_003-ai-prompt.png",
+    "8": "browser/screenshots/test-failed-1.png",
+    "9": "browser/screenshots/test-finished-1.png"
+  },
+  "total_steps": 9
+}

@@ -1,0 +1,58 @@
+{
+  "cuj_id": "checkout",
+  "test_title": "happy-path checkout completes successfully",
+  "passed": false,
+  "passed_cleanly": false,
+  "status": "unexpected",
+  "expected_status": "passed",
+  "duration_ms": 19423,
+  "stats": {
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0,
+    "duration_ms": 26318.321,
+    "start_time": "2026-04-13T05:02:02.243Z"
+  },
+  "retry_count": 0,
+  "attempts": [
+    {
+      "index": 0,
+      "status": "failed",
+      "duration_ms": 19423,
+      "retry": 0,
+      "error": {
+        "message": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText(/your shopping cart is empty/i)\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 10000ms\n  - waiting for getByText(/your shopping cart is empty/i)\n",
+        "snippet": "  73 |   // EmptyCart; without this explicit user action checkout can mask the backend error.\n  74 |   await page.getByRole('button', { name: /empty cart/i }).click();\n> 75 |   await expect(page.getByText(/your shopping cart is empty/i)).toBeVisible({ timeout: 10_000 });\n     |                                                                ^\n  76 |   await page.screenshot({ path: testInfo.outputPath('step_004-cart-empty.png'), fullPage: true });\n  77 |\n  78 |   await page.goto('/', { waitUntil: 'domcontentloaded' });",
+        "location": "***"
+      }
+    }
+  ],
+  "first_failed_attempt": {
+    "index": 0,
+    "status": "failed",
+    "duration_ms": 19423,
+    "retry": 0,
+    "error": {
+      "message": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText(/your shopping cart is empty/i)\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 10000ms\n  - waiting for getByText(/your shopping cart is empty/i)\n",
+      "snippet": "  73 |   // EmptyCart; without this explicit user action checkout can mask the backend error.\n  74 |   await page.getByRole('button', { name: /empty cart/i }).click();\n> 75 |   await expect(page.getByText(/your shopping cart is empty/i)).toBeVisible({ timeout: 10_000 });\n     |                                                                ^\n  76 |   await page.screenshot({ path: testInfo.outputPath('step_004-cart-empty.png'), fullPage: true });\n  77 |\n  78 |   await page.goto('/', { waitUntil: 'domcontentloaded' });",
+      "location": "***"
+    }
+  },
+  "last_attempt": {
+    "index": 0,
+    "status": "failed",
+    "duration_ms": 19423,
+    "retry": 0,
+    "error": {
+      "message": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText(/your shopping cart is empty/i)\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 10000ms\n  - waiting for getByText(/your shopping cart is empty/i)\n",
+      "snippet": "  73 |   // EmptyCart; without this explicit user action checkout can mask the backend error.\n  74 |   await page.getByRole('button', { name: /empty cart/i }).click();\n> 75 |   await expect(page.getByText(/your shopping cart is empty/i)).toBeVisible({ timeout: 10_000 });\n     |                                                                ^\n  76 |   await page.screenshot({ path: testInfo.outputPath('step_004-cart-empty.png'), fullPage: true });\n  77 |\n  78 |   await page.goto('/', { waitUntil: 'domcontentloaded' });",
+      "location": "***"
+    }
+  },
+  "error": {
+    "message": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText(/your shopping cart is empty/i)\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 10000ms\n  - waiting for getByText(/your shopping cart is empty/i)\n",
+    "snippet": "  73 |   // EmptyCart; without this explicit user action checkout can mask the backend error.\n  74 |   await page.getByRole('button', { name: /empty cart/i }).click();\n> 75 |   await expect(page.getByText(/your shopping cart is empty/i)).toBeVisible({ timeout: 10_000 });\n     |                                                                ^\n  76 |   await page.screenshot({ path: testInfo.outputPath('step_004-cart-empty.png'), fullPage: true });\n  77 |\n  78 |   await page.goto('/', { waitUntil: 'domcontentloaded' });",
+    "location": "***"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "services": [
+    {
+      "name": "explore",
+      "type": "web",
+      "language": "javascript"
+    },
+    {
+      "name": "decide",
+      "type": "web",
+      "language": "javascript"
+    },
+    {
+      "name": "checkout",
+      "type": "web",
+      "language": "javascript"
+    },
+    {
+      "name": "integration",
+      "type": "web",
+      "language": "javascript"
+    },
+    {
+      "name": "fault-proxy",
+      "type": "research",
+      "language": "typescript"
+    }
+  ],
+  "call_graph": {
+    "integration": [
+      "explore",
+      "decide",
+      "checkout"
+    ]
+  },
+  "note": "All services run in a single Docker container. integration is the ESI gateway.",
+  "tractor_store_image": "ghcr.io/neuland/tractor-store-preact:latest"
+}
