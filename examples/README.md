@@ -3,11 +3,6 @@
 This folder is a **browsable preview** of CUJBench for readers who want to see
 the released scenario structure without restoring the full archive.
 
-The files under `examples/scenarios/` are copied **verbatim from the released
-review bundle** in `artifacts/cuj-scenarios-review-public-2026-04-25-15bf9db.tar.gz`.
-They are intentionally sourced from the release artifact rather than the evolving
-internal capture tree, so the preview matches what was actually packaged.
-
 ## Included Scenarios
 
 - `SCEN-005-cart-failure`: OTel Demo backend failure with traces, logs, recent changes, and a grounded cart root cause
