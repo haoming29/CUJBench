@@ -38,6 +38,32 @@ bash scripts/restore_scenario_bundle.sh \
 
 This extracts a `scenarios/` directory into the destination path.
 
+## Run Evaluation
+
+Install the evaluation harness and configure your API key:
+
+```bash
+uv sync --group dev
+cp .env.example .env
+```
+
+Set `OPENROUTER_API_KEY` in `.env`, then run a single evaluation:
+
+```bash
+uv run python -m harness.run_eval \
+  --scenario-id SCEN-005-cart-failure \
+  --baseline agent-full \
+  --model anthropic/claude-sonnet-4.6
+```
+
+Other supported baselines:
+
+- `agent-full`
+- `agent-browser-only`
+- `baseline-retrieval`
+
+For batch runs and more evaluation details, see [docs/evaluation.md](docs/evaluation.md).
+
 ## Restored Scenario Layout
 
 ```text
