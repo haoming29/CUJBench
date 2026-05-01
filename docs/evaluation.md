@@ -54,6 +54,22 @@ Other supported baselines:
 - `agent-browser-only`
 - `baseline-retrieval`
 
+## Available Models
+
+The current evaluation roster is:
+
+| Model | Notes |
+|---|---|
+| `anthropic/claude-sonnet-4.6` | Frontier model via OpenRouter |
+| `openai/gpt-5.4` | Frontier model via OpenRouter |
+| `google/gemini-3.1-pro-preview` | Frontier model via OpenRouter |
+| `qwen/qwen3-vl-235b-a22b-instruct` | Open-source vision-language model |
+| `z-ai/glm-4.6v` | Open-source multimodal model |
+| `meta-llama/llama-4-scout:groq` | Llama 4 Scout pinned to the Groq provider |
+
+These defaults are used by `harness.run_batch`. You can also pass other
+LiteLLM-compatible model IDs directly to `harness.run_eval`.
+
 Example browser-only run:
 
 ```bash

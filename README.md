@@ -62,6 +62,14 @@ Other supported baselines:
 - `agent-browser-only`
 - `baseline-retrieval`
 
+## Evaluation Baselines
+
+| Baseline | Description |
+|---|---|
+| `agent-full` | Tool-calling agent with access to the full CUJBench tool surface. |
+| `agent-browser-only` | Tool-calling agent restricted to browser and frontend evidence only. |
+| `baseline-retrieval` | BM25 retrieval over cached evidence followed by a single LLM diagnosis call. |
+
 For batch runs and more evaluation details, see [docs/evaluation.md](docs/evaluation.md).
 
 ## Restored Scenario Layout
