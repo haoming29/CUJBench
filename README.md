@@ -31,12 +31,11 @@ git lfs pull
 Restore the corpus into a local workspace:
 
 ```bash
-bash scripts/restore_scenario_bundle.sh \
-  --bundle artifacts/cuj-scenarios-review-public-2026-04-25-15bf9db.tar.gz \
-  --dest /path/to/workspace
+uv run cujbench restore --dest /path/to/workspace
 ```
 
-This extracts a `scenarios/` directory into the destination path.
+This extracts a `scenarios/` directory into the destination path. If you want to
+restore a non-default archive, pass `--bundle /path/to/archive.tar.gz`.
 
 ## Repository Layout
 
@@ -45,8 +44,8 @@ cuj-bench-corpus/
 ├── artifacts/        # Released corpus bundle and manifest
 ├── docs/             # Evaluation guide and paper-facing assets
 ├── harness/          # Deterministic tool server, baselines, scoring, and runners
-├── scripts/          # Bundle restore helper
-├── tests_py/         # Public evaluation-harness test suite
+├── scripts/          # Shell helper for bundle restore compatibility
+├── tests/            # Public evaluation-harness test suite
 ├── .env.example      # Evaluation environment template
 ├── batch_config.json # Batch-eval concurrency configuration
 └── pyproject.toml    # Evaluation package and tooling configuration
@@ -64,7 +63,7 @@ cp .env.example .env
 Set `OPENROUTER_API_KEY` in `.env`, then run a single evaluation:
 
 ```bash
-uv run python -m harness.run_eval \
+uv run cujbench eval \
   --scenario-id SCEN-005-cart-failure \
   --baseline agent-full \
   --model anthropic/claude-sonnet-4.6
@@ -85,6 +84,9 @@ Other supported baselines:
 | `baseline-retrieval` | BM25 retrieval over cached evidence followed by a single LLM diagnosis call. |
 
 For batch runs and more evaluation details, see [docs/evaluation.md](docs/evaluation.md).
+
+For users who prefer direct module invocation, `python -m harness.run_eval` and
+`python -m harness.run_batch` remain available, but the primary CLI is `cujbench`.
 
 ## Restored Scenario Layout
 

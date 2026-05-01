@@ -1,3 +1,7 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
 [project]
 name = "cujbench"
 version = "0.1.0"
@@ -23,6 +27,9 @@ dev = [
     "ruff>=0.11.0",
 ]
 
+[project.scripts]
+cujbench = "harness.cli:main"
+
 [tool.setuptools.packages.find]
 where = ["."]
 include = ["harness*"]
@@ -40,7 +47,7 @@ ignore = ["E501"]
 "harness/run_eval.py" = ["E402"]
 
 [tool.pytest.ini_options]
-testpaths = ["tests_py"]
+testpaths = ["tests"]
 markers = [
     "integration: tests requiring a restored corpus and model credentials",
 ]

@@ -3,18 +3,18 @@ CUJBench eval runner.
 
 Usage:
     # agent-full (full ReAct agent) — all models via OpenRouter
-    uv run python -m harness.run_eval --scenario-id SCEN-005-cart-failure \
+    uv run cujbench eval --scenario-id SCEN-005-cart-failure \
         --model anthropic/claude-sonnet-4.6
 
     # agent-browser-only (browser tools only)
-    uv run python -m harness.run_eval --scenario-id SCEN-005-cart-failure \
+    uv run cujbench eval --scenario-id SCEN-005-cart-failure \
         --model google/gemini-3.1-pro-preview --baseline agent-browser-only
 
     # baseline-retrieval (BM25 retrieval + single LLM call)
-    uv run python -m harness.run_eval --scenario-id SCEN-005-cart-failure \
+    uv run cujbench eval --scenario-id SCEN-005-cart-failure \
         --model anthropic/claude-sonnet-4.6 --baseline baseline-retrieval
 
-    uv run python -m harness.run_eval --scenario-id SCEN-001-baseline \
+    uv run cujbench eval --scenario-id SCEN-001-baseline \
         --model openai/gpt-5.4 --max-steps 10 --output results/
 
 Evaluation model roster (all via OpenRouter — set OPENROUTER_API_KEY):

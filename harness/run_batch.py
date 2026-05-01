@@ -7,19 +7,19 @@ batch_config.json so concurrency is capped per-model without blocking other mode
 
 Usage:
     # Smoke test (5 scenarios × 6 models × 3 baselines = 90 runs)
-    uv run python -m harness.run_batch --smoke
+    uv run cujbench batch --smoke
 
     # Full evaluation (all scenarios)
-    uv run python -m harness.run_batch
+    uv run cujbench batch
 
     # Custom slice via env overrides
     SCENARIOS="SCEN-001-baseline SCEN-005-cart-failure" \\
     MODELS="anthropic/claude-sonnet-4.6" \\
     BASELINES="agent-full" \\
-        uv run python -m harness.run_batch --output results/myrun
+        uv run cujbench batch --output results/myrun
 
     # Point at a custom config
-    uv run python -m harness.run_batch --config path/to/batch_config.json
+    uv run cujbench batch --config path/to/batch_config.json
 """
 
 from __future__ import annotations
