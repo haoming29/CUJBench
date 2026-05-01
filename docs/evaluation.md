@@ -32,17 +32,16 @@ CUJBENCH_SCENARIOS_DIR=/absolute/path/to/scenarios
 If you want to restore the released corpus into this repository:
 
 ```bash
-bash scripts/restore_scenario_bundle.sh \
-  --bundle artifacts/cuj-scenarios-review-public-2026-04-25-15bf9db.tar.gz \
-  --dest .
+uv run cujbench restore --dest .
 ```
 
 This creates `./scenarios`, which the harness will detect automatically.
+If you need a specific archive, pass `--bundle /path/to/archive.tar.gz`.
 
 ## Run One Evaluation
 
 ```bash
-uv run python -m harness.run_eval \
+uv run cujbench eval \
   --scenario-id SCEN-005-cart-failure \
   --baseline agent-full \
   --model anthropic/claude-sonnet-4.6
@@ -67,13 +66,13 @@ The current evaluation roster is:
 | `z-ai/glm-4.6v` | Open-source multimodal model |
 | `meta-llama/llama-4-scout:groq` | Llama 4 Scout pinned to the Groq provider |
 
-These defaults are used by `harness.run_batch`. You can also pass other
-LiteLLM-compatible model IDs directly to `harness.run_eval`.
+These defaults are used by `cujbench batch`. You can also pass other
+LiteLLM-compatible model IDs directly to `cujbench eval`.
 
 Example browser-only run:
 
 ```bash
-uv run python -m harness.run_eval \
+uv run cujbench eval \
   --scenario-id SCEN-113-ts-checkout-fragment-500 \
   --baseline agent-browser-only \
   --model openai/gpt-5.4
@@ -82,7 +81,7 @@ uv run python -m harness.run_eval \
 Example retrieval baseline:
 
 ```bash
-uv run python -m harness.run_eval \
+uv run cujbench eval \
   --scenario-id SCEN-005-cart-failure \
   --baseline baseline-retrieval \
   --model google/gemini-3.1-pro-preview
@@ -93,7 +92,7 @@ Outputs are written under `results/trial_NNN_TIMESTAMP/` by default.
 ## Run Batch Evaluation
 
 ```bash
-uv run python -m harness.run_batch --smoke
+uv run cujbench batch --smoke
 ```
 
 For a custom slice:
@@ -102,10 +101,14 @@ For a custom slice:
 SCENARIOS="SCEN-001-baseline SCEN-005-cart-failure" \
 MODELS="anthropic/claude-sonnet-4.6 openai/gpt-5.4" \
 BASELINES="agent-full baseline-retrieval" \
-uv run python -m harness.run_batch
+uv run cujbench batch
 ```
 
 Concurrency is controlled by `batch_config.json`.
+
+The direct module forms `python -m harness.run_eval` and
+`python -m harness.run_batch` also work, but the installed `cujbench` entry
+point is the intended UX.
 
 ## Output Layout
 
