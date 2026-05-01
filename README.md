@@ -148,10 +148,10 @@ For the full metadata map, see `scenarios/registry.json` after restoring the bun
 
 ## Benchmark Components
 
-- [✅ Available] **Scenario Corpus**: Released scenarios with cached tool responses and scoring annotations.
-- [✅ Available] **Evaluation Harness**: Deterministic evaluation with `agent-full`, `agent-browser-only`, and `baseline-retrieval`.
-- [✅ Available] **CLI Workflows**: Restore, single-run, and batch-evaluation commands for the public release.
-- [🚧 Coming Soon] **Scenario Generation And Packaging Pipeline**: Public capture, packaging, and bundle-construction workflow.
+- ✅ **Scenario Corpus**: Released scenarios with cached tool responses and scoring annotations.
+- ✅ **Evaluation Harness**: Deterministic evaluation with `agent-full`, `agent-browser-only`, and `baseline-retrieval`.
+- ✅ **CLI Workflows**: Restore, single-run, and batch-evaluation commands for the public release.
+- 🚧 **Scenario Generation And Packaging Pipeline (coming soon)**: Public capture, packaging, and bundle-construction workflow.
 
 ## Citation
 
