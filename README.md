@@ -1,7 +1,6 @@
-# CUJBench
+# CUJBench: Benchmarking LLM Agents on Cross-Modal Failure Diagnosis from Browser to Backend
 
 <div align="center">
-  <h3>Benchmarking LLM Agents on Cross-Modal Failure Diagnosis from Browser to Backend</h3>
   <p>
     <img src="https://img.shields.io/badge/Scenarios-87-0b7a75" alt="87 scenarios" />
     <img src="https://img.shields.io/badge/Fixed%20Tools-12-6f42c1" alt="12 fixed tools" />
@@ -11,15 +10,15 @@
   <img src="assets/readme/cujbench-teaser.png" alt="CUJBench teaser showing scenario generation and evaluation harness" width="100%" />
 </div>
 
-CUJBench is a benchmark for diagnosing failed critical user journeys by connecting browser-visible symptoms with backend observability evidence. Each scenario is packaged as a deterministic multi-modal snapshot behind a fixed 12-tool interface, so every agent run sees the same screenshots, network traces, logs, traces, metrics, and operational context.
+CUJBench is a benchmark for diagnosing failed critical user journeys by connecting **browser-visible symptoms** with **backend observability evidence**. Each scenario is packaged as a deterministic multi-modal snapshot behind a fixed **12-tool interface**, so every agent run sees the same screenshots, network traces, logs, traces, metrics, and operational context.
 
-The benchmark contains 87 labeled scenarios with layered ground truth for root-cause prediction, evidence citation, and reference-trajectory evaluation. The paper shows that six frontier models remain far from saturation on this task: overall accuracy is 19.7% with a ceiling of 52%, and the main bottleneck is cross-modal synthesis rather than evidence retrieval alone.
+The benchmark contains **87 labeled scenarios** with layered ground truth for **root-cause prediction**, **evidence citation**, and **reference-trajectory evaluation**. The paper shows that six frontier models remain far from saturation on this task: overall accuracy is **19.7%** with a ceiling of **52%**, and the main bottleneck is **cross-modal synthesis** rather than evidence retrieval alone.
 
 ## Why CUJBench
 
-- First benchmark in this area to combine browser-visible failure evidence with backend observability in a diagnosis task
-- Deterministic snapshot evaluation with a fixed read-only tool surface for cross-run comparability
-- Layered ground truth with root-cause labels, evidence IDs, and reference diagnostic trajectories
+- **First benchmark** in this area to combine browser-visible failure evidence with backend observability in a diagnosis task
+- **Deterministic snapshot evaluation** with a fixed read-only tool surface for cross-run comparability
+- **Layered ground truth** with root-cause labels, evidence IDs, and reference diagnostic trajectories
 
 The released artifact expands to `scenarios/` with the active registry, taxonomy metadata, evaluation-set metadata, and 87 scenario directories containing cached tool responses and ground-truth annotations.
 
@@ -77,6 +76,23 @@ Scenario ID conventions:
 - `SCEN-1xx-*` corresponds to Tractor Store
 
 For the full metadata map, see `scenarios/registry.json` after restoring the bundle.
+
+## Available Tools
+
+| Tool | What it provides |
+|---|---|
+| `view_screenshot` | Captured browser screenshots for the failed or degraded page state |
+| `get_browser_console` | Browser console logs, warnings, and JavaScript errors |
+| `get_network_requests` | Network request and response records, including timing and status details |
+| `get_dom_snapshot` | The captured DOM or HTML state of the rendered page |
+| `search_logs` | Backend service logs relevant to the scenario |
+| `get_traces` | Distributed tracing data across services involved in the failing flow |
+| `get_error_rate` | Error-rate metrics for relevant services or endpoints |
+| `get_recent_changes` | Recent deploy or change context associated with the scenario |
+| `get_service_topology` | Service dependency and call-topology context |
+| `get_cuj_report` | The execution report for the critical user journey test |
+| `get_browser_storage` | Browser storage state such as cookies and local storage |
+| `get_frontend_spans` | Browser-side spans or frontend telemetry associated with the run |
 
 ## Benchmark Components
 
