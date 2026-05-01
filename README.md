@@ -2,17 +2,15 @@
 
 <div align="center">
   <p>
-    <img src="https://img.shields.io/badge/Scenarios-87-0b7a75" alt="87 scenarios" />
-    <img src="https://img.shields.io/badge/Fixed%20Tools-12-6f42c1" alt="12 fixed tools" />
     <img src="https://img.shields.io/badge/arXiv-2604.23455-b31b1b" alt="arXiv 2604.23455" />
     <img src="https://img.shields.io/badge/License-Apache%202.0-2da44e" alt="Apache 2.0 license" />
   </p>
-  <img src="assets/readme/cujbench-teaser.png" alt="CUJBench teaser showing scenario generation and evaluation harness" width="100%" />
+  <img src="docs/img/CUJBenchTeaser.png" alt="CUJBench teaser showing scenario generation and evaluation harness" width="100%" />
 </div>
 
 CUJBench is a benchmark for diagnosing failed critical user journeys by connecting **browser-visible symptoms** with **backend observability evidence**. Each scenario is packaged as a deterministic multi-modal snapshot behind a fixed **12-tool interface**, so every agent run sees the same screenshots, network traces, logs, traces, metrics, and operational context.
 
-The benchmark contains **87 labeled scenarios** with layered ground truth for **root-cause prediction**, **evidence citation**, and **reference-trajectory evaluation**. The paper shows that six frontier models remain far from saturation on this task: overall accuracy is **19.7%** with a ceiling of **52%**, and the main bottleneck is **cross-modal synthesis** rather than evidence retrieval alone.
+The benchmark contains **87 labeled scenarios** with layered ground truth for **root-cause prediction**, **evidence citation**, and **reference-trajectory evaluation**. The paper shows that six frontier models remain far from saturation on this task: overall accuracy is **19.7%** with a ceiling of **52%**.
 
 ## Why CUJBench
 
