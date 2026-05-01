@@ -38,6 +38,54 @@ bash scripts/restore_scenario_bundle.sh \
 
 This extracts a `scenarios/` directory into the destination path.
 
+## Repository Layout
+
+```text
+cuj-bench-corpus/
+├── artifacts/        # Released corpus bundle and manifest
+├── docs/             # Evaluation guide and paper-facing assets
+├── harness/          # Deterministic tool server, baselines, scoring, and runners
+├── scripts/          # Bundle restore helper
+├── tests_py/         # Public evaluation-harness test suite
+├── .env.example      # Evaluation environment template
+├── batch_config.json # Batch-eval concurrency configuration
+└── pyproject.toml    # Evaluation package and tooling configuration
+```
+
+## Run Evaluation
+
+Install the evaluation harness and configure your API key:
+
+```bash
+uv sync --group dev
+cp .env.example .env
+```
+
+Set `OPENROUTER_API_KEY` in `.env`, then run a single evaluation:
+
+```bash
+uv run python -m harness.run_eval \
+  --scenario-id SCEN-005-cart-failure \
+  --baseline agent-full \
+  --model anthropic/claude-sonnet-4.6
+```
+
+Other supported baselines:
+
+- `agent-full`
+- `agent-browser-only`
+- `baseline-retrieval`
+
+## Evaluation Baselines
+
+| Baseline | Description |
+|---|---|
+| `agent-full` | Tool-calling agent with access to the full CUJBench tool surface. |
+| `agent-browser-only` | Tool-calling agent restricted to browser and frontend evidence only. |
+| `baseline-retrieval` | BM25 retrieval over cached evidence followed by a single LLM diagnosis call. |
+
+For batch runs and more evaluation details, see [docs/evaluation.md](docs/evaluation.md).
+
 ## Restored Scenario Layout
 
 ```text
