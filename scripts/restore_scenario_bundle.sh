@@ -60,11 +60,15 @@ mkdir -p "$DEST"
 if [[ $FORCE -eq 1 ]]; then
   tar -xzf "$BUNDLE" -C "$DEST"
 else
-  tar --skip-old-files -xzf "$BUNDLE" -C "$DEST"
+  if tar --help 2>/dev/null | grep -q -- "--skip-old-files"; then
+    tar --skip-old-files -xzf "$BUNDLE" -C "$DEST"
+  else
+    tar -xzkf "$BUNDLE" -C "$DEST"
+  fi
 fi
 
 echo "Restored bundle: $BUNDLE"
 echo "Destination: $DEST"
 if [[ $FORCE -eq 0 ]]; then
-  echo "Existing files were preserved via --skip-old-files."
+  echo "Existing files were preserved during extraction."
 fi
