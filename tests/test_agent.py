@@ -1,4 +1,11 @@
-from smolagents import ToolCallingAgent
+from PIL import Image
+from smolagents import Tool, ToolCallingAgent
+from smolagents.models import (
+    ChatMessage,
+    ChatMessageToolCall,
+    ChatMessageToolCallFunction,
+    Model,
+)
 
 from harness.agent import make_agent
 from harness.prompts import (
@@ -17,6 +24,71 @@ def test_make_agent_with_system_prompt():
     prompt = build_system_prompt(max_steps=8)
     agent = make_agent("openai/gpt-4o-mini", tools=[], max_steps=8, system_prompt=prompt)
     assert isinstance(agent, ToolCallingAgent)
+
+
+class _FakeScreenshotTool(Tool):
+    name = "fake_screenshot"
+    description = "Returns a test screenshot."
+    inputs: dict = {}
+    output_type = "image"
+
+    def forward(self):
+        return Image.new("RGB", (16, 16), color="red")
+
+
+class _InspectingImageModel(Model):
+    def __init__(self):
+        super().__init__(model_id="fake-image-inspector")
+        self.seen_image_by_call: list[bool] = []
+
+    def generate(self, messages, **kwargs):
+        saw_image = any(
+            isinstance(getattr(message, "content", None), list)
+            and any(part.get("type") == "image" for part in message.content)
+            for message in messages
+        )
+        self.seen_image_by_call.append(saw_image)
+
+        if len(self.seen_image_by_call) == 1:
+            return ChatMessage(
+                role="assistant",
+                content=None,
+                tool_calls=[
+                    ChatMessageToolCall(
+                        id="call_fake_screenshot",
+                        type="function",
+                        function=ChatMessageToolCallFunction(
+                            name="fake_screenshot",
+                            arguments={},
+                        ),
+                    )
+                ],
+            )
+
+        return ChatMessage(
+            role="assistant",
+            content=None,
+            tool_calls=[
+                ChatMessageToolCall(
+                    id="call_final_answer",
+                    type="function",
+                    function=ChatMessageToolCallFunction(
+                        name="final_answer",
+                        arguments={"answer": "done"},
+                    ),
+                )
+            ],
+        )
+
+
+def test_tool_image_output_is_sent_to_next_model_call():
+    agent = make_agent("openai/gpt-4o-mini", tools=[_FakeScreenshotTool()], max_steps=2)
+    model = _InspectingImageModel()
+    agent.model = model
+
+    assert agent.run("Read the screenshot.") == "done"
+
+    assert model.seen_image_by_call == [False, True]
 
 
 def test_build_system_prompt_contains_step_budget():
