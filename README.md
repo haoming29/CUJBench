@@ -27,24 +27,58 @@ CUJBench is a benchmark for failure diagnosis that combines browser-visible evid
 git clone <repo-url>
 cd cuj-bench-corpus
 git lfs pull
+uv sync --group dev
 ```
 
-Restore the corpus into a local directory:
+Restore the corpus into the repository workspace:
 
 ```bash
-bash scripts/restore_scenario_bundle.sh \
-  --bundle artifacts/cuj-scenarios-review-public-2026-04-25-15bf9db.tar.gz \
-  --dest /path/to/workspace
+uv run cujbench restore --dest .
 ```
 
-This extracts a `scenarios/` directory into the destination path.
+This extracts a `scenarios/` directory into the destination path. If you want
+to restore a non-default archive, pass `--bundle /path/to/archive.tar.gz`.
 
 ## Browse Example Scenarios
 
 If you want to inspect a few representative released scenarios without
 restoring the full bundle, see [examples/](examples).
 
-## Extracted Layout
+## Repository Layout
+
+```text
+cuj-bench-corpus/
+├── artifacts/        # Corpus bundle and manifest
+├── docs/             # Evaluation documentation
+├── examples/         # Small browseable subset of released scenarios
+├── harness/          # Source code of the evaluation harness
+├── scripts/          # Restore helper
+├── tests/            # Python tests for the harness
+├── .env.example      # Environment variable template
+└── batch_config.json # Batch-evaluation concurrency configuration
+```
+
+## Run Evaluation
+
+Set `OPENROUTER_API_KEY` in `.env`, then run a single evaluation:
+
+```bash
+uv run cujbench eval \
+  --scenario-id SCEN-005-cart-failure \
+  --baseline agent-full \
+  --model anthropic/claude-sonnet-4.6
+```
+
+Supported baselines:
+
+- `agent-full`
+- `agent-browser-only`
+- `baseline-retrieval`
+
+For batch runs, model roster details, and output layout, see
+[docs/evaluation.md](docs/evaluation.md).
+
+## Restored Scenario Layout
 
 After extraction, the corpus is organized under `scenarios/`:
 
@@ -84,4 +118,4 @@ For the full mapping and metadata for every scenario, see `scenarios/registry.js
 
 - The main dataset artifact is the tarball in `artifacts/`.
 - Integrity and bundle metadata are recorded in the adjacent manifest JSON.
-- This repository is intentionally corpus-only for anonymous review.
+- This repository is intentionally anonymized for review and includes the frozen corpus artifact, representative examples, and the evaluation harness.
