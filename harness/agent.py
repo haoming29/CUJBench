@@ -29,8 +29,10 @@ import json
 import os
 import re
 
+import PIL.Image
 from smolagents import LiteLLMModel, PromptTemplates, Tool, ToolCallingAgent
-from smolagents.agents import EMPTY_PROMPT_TEMPLATES
+from smolagents.agent_types import AgentImage
+from smolagents.agents import EMPTY_PROMPT_TEMPLATES, ToolOutput
 from smolagents.models import ChatMessage, ChatMessageToolCall, ChatMessageToolCallFunction
 
 # Strips GLM reasoning/thinking tokens emitted by GLM-4v reasoning models.
@@ -297,6 +299,29 @@ class _QwenSafeModel(LiteLLMModel):
         return result
 
 
+class CujToolCallingAgent(ToolCallingAgent):
+    """
+    ToolCallingAgent variant that forwards image tool outputs to the next model call.
+
+    smolagents stores AgentImage tool outputs in agent state and records only the
+    textual placeholder "Stored 'image.png' in memory." as the observation. CUJBench
+    screenshot tools need the actual image in ActionStep.observations_images so the
+    following model step receives multimodal content.
+    """
+
+    def process_tool_calls(self, chat_message, memory_step):
+        observed_images: list[PIL.Image.Image] = []
+        for output in super().process_tool_calls(chat_message, memory_step):
+            if isinstance(output, ToolOutput) and isinstance(output.output, AgentImage):
+                observed_images.append(output.output.to_raw())
+            yield output
+
+        if observed_images:
+            memory_step.observations_images = (
+                memory_step.observations_images or []
+            ) + observed_images
+
+
 MAX_TOKENS = (
     8192  # per-call output token cap; balances response quality vs OpenRouter credit reservation
 )
@@ -345,9 +370,9 @@ def make_agent(
     tools: list[Tool],
     max_steps: int = 12,
     system_prompt: str | None = None,
-) -> ToolCallingAgent:
+) -> CujToolCallingAgent:
     """
-    Return a ToolCallingAgent backed by any LiteLLM-compatible model.
+    Return a CUJBench ToolCallingAgent backed by any LiteLLM-compatible model.
 
     Pass system_prompt to override the default smolagents system prompt.
     The agent does NOT know the scenario_id — tools are already bound to
@@ -373,4 +398,4 @@ def make_agent(
         templates = dict(EMPTY_PROMPT_TEMPLATES)
         templates["system_prompt"] = system_prompt
         kwargs["prompt_templates"] = PromptTemplates(**templates)
-    return ToolCallingAgent(tools=tools, model=model, max_steps=max_steps, **kwargs)
+    return CujToolCallingAgent(tools=tools, model=model, max_steps=max_steps, **kwargs)
