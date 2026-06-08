@@ -1,0 +1,13 @@
+.env
+.pytest_cache/
+.ruff_cache/
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+results/
+scenarios/
+!examples/scenarios/
+!examples/scenarios/**
